@@ -1,0 +1,518 @@
+lang,compiler,type,n,pattern,algo,ns_per_element
+C++,gcc,int32,1000,"random",Prefix Pivot Sort,15.280
+C++,gcc,int32,1000,"random",Prefix Pivot Sort + radix,16.087
+C++,gcc,int32,1000,"random",pdqsort,16.087
+C++,gcc,int32,1000,"random",std::sort,30.136
+C++,gcc,int32,1000,"random",Timsort,48.631
+C++,gcc,int32,1000,"sorted",Prefix Pivot Sort,0.279
+C++,gcc,int32,1000,"sorted",Prefix Pivot Sort + radix,0.274
+C++,gcc,int32,1000,"sorted",pdqsort,0.488
+C++,gcc,int32,1000,"sorted",std::sort,3.805
+C++,gcc,int32,1000,"sorted",Timsort,0.294
+C++,gcc,int32,1000,"reversed",Prefix Pivot Sort,0.522
+C++,gcc,int32,1000,"reversed",Prefix Pivot Sort + radix,0.516
+C++,gcc,int32,1000,"reversed",pdqsort,1.229
+C++,gcc,int32,1000,"reversed",std::sort,2.942
+C++,gcc,int32,1000,"reversed",Timsort,0.581
+C++,gcc,int32,1000,"nearly sorted (1%)",Prefix Pivot Sort,3.089
+C++,gcc,int32,1000,"nearly sorted (1%)",Prefix Pivot Sort + radix,3.020
+C++,gcc,int32,1000,"nearly sorted (1%)",pdqsort,3.324
+C++,gcc,int32,1000,"nearly sorted (1%)",std::sort,4.587
+C++,gcc,int32,1000,"nearly sorted (1%)",Timsort,4.914
+C++,gcc,int32,1000,"few distinct (4)",Prefix Pivot Sort,1.877
+C++,gcc,int32,1000,"few distinct (4)",Prefix Pivot Sort + radix,1.842
+C++,gcc,int32,1000,"few distinct (4)",pdqsort,2.468
+C++,gcc,int32,1000,"few distinct (4)",std::sort,11.513
+C++,gcc,int32,1000,"few distinct (4)",Timsort,28.305
+C++,gcc,int32,1000,"up-then-down",Prefix Pivot Sort,1.047
+C++,gcc,int32,1000,"up-then-down",Prefix Pivot Sort + radix,1.096
+C++,gcc,int32,1000,"up-then-down",pdqsort,8.161
+C++,gcc,int32,1000,"up-then-down",std::sort,9.698
+C++,gcc,int32,1000,"up-then-down",Timsort,1.040
+C++,gcc,int32,1000,"sorted + random tail",Prefix Pivot Sort,2.390
+C++,gcc,int32,1000,"sorted + random tail",Prefix Pivot Sort + radix,2.295
+C++,gcc,int32,1000,"sorted + random tail",pdqsort,13.721
+C++,gcc,int32,1000,"sorted + random tail",std::sort,18.137
+C++,gcc,int32,1000,"sorted + random tail",Timsort,3.088
+C++,gcc,int32,1000,"sorted, big first",Prefix Pivot Sort,0.914
+C++,gcc,int32,1000,"sorted, big first",Prefix Pivot Sort + radix,0.930
+C++,gcc,int32,1000,"sorted, big first",pdqsort,7.047
+C++,gcc,int32,1000,"sorted, big first",std::sort,4.346
+C++,gcc,int32,1000,"sorted, big first",Timsort,1.206
+C++,gcc,int32,1000,"3 runs (up/down/up)",Prefix Pivot Sort,1.900
+C++,gcc,int32,1000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,1.611
+C++,gcc,int32,1000,"3 runs (up/down/up)",pdqsort,9.904
+C++,gcc,int32,1000,"3 runs (up/down/up)",std::sort,8.858
+C++,gcc,int32,1000,"3 runs (up/down/up)",Timsort,1.673
+C++,gcc,int32,1000,"random head + sorted",Prefix Pivot Sort,3.535
+C++,gcc,int32,1000,"random head + sorted",Prefix Pivot Sort + radix,3.593
+C++,gcc,int32,1000,"random head + sorted",pdqsort,13.246
+C++,gcc,int32,1000,"random head + sorted",std::sort,16.193
+C++,gcc,int32,1000,"random head + sorted",Timsort,5.837
+C++,gcc,int32,1000,"reversed, equal keys",Prefix Pivot Sort,0.518
+C++,gcc,int32,1000,"reversed, equal keys",Prefix Pivot Sort + radix,0.534
+C++,gcc,int32,1000,"reversed, equal keys",pdqsort,2.116
+C++,gcc,int32,1000,"reversed, equal keys",std::sort,3.591
+C++,gcc,int32,1000,"reversed, equal keys",Timsort,8.029
+C++,gcc,int32,100000,"random",Prefix Pivot Sort,20.861
+C++,gcc,int32,100000,"random",Prefix Pivot Sort + radix,6.177
+C++,gcc,int32,100000,"random",pdqsort,21.213
+C++,gcc,int32,100000,"random",std::sort,48.913
+C++,gcc,int32,100000,"random",Timsort,74.650
+C++,gcc,int32,100000,"sorted",Prefix Pivot Sort,0.357
+C++,gcc,int32,100000,"sorted",Prefix Pivot Sort + radix,0.295
+C++,gcc,int32,100000,"sorted",pdqsort,0.519
+C++,gcc,int32,100000,"sorted",std::sort,5.676
+C++,gcc,int32,100000,"sorted",Timsort,0.461
+C++,gcc,int32,100000,"reversed",Prefix Pivot Sort,0.582
+C++,gcc,int32,100000,"reversed",Prefix Pivot Sort + radix,0.581
+C++,gcc,int32,100000,"reversed",pdqsort,1.087
+C++,gcc,int32,100000,"reversed",std::sort,4.321
+C++,gcc,int32,100000,"reversed",Timsort,0.830
+C++,gcc,int32,100000,"nearly sorted (1%)",Prefix Pivot Sort,6.150
+C++,gcc,int32,100000,"nearly sorted (1%)",Prefix Pivot Sort + radix,5.801
+C++,gcc,int32,100000,"nearly sorted (1%)",pdqsort,6.522
+C++,gcc,int32,100000,"nearly sorted (1%)",std::sort,7.883
+C++,gcc,int32,100000,"nearly sorted (1%)",Timsort,5.968
+C++,gcc,int32,100000,"few distinct (4)",Prefix Pivot Sort,1.967
+C++,gcc,int32,100000,"few distinct (4)",Prefix Pivot Sort + radix,2.212
+C++,gcc,int32,100000,"few distinct (4)",pdqsort,2.637
+C++,gcc,int32,100000,"few distinct (4)",std::sort,12.620
+C++,gcc,int32,100000,"few distinct (4)",Timsort,28.449
+C++,gcc,int32,100000,"up-then-down",Prefix Pivot Sort,1.270
+C++,gcc,int32,100000,"up-then-down",Prefix Pivot Sort + radix,1.288
+C++,gcc,int32,100000,"up-then-down",pdqsort,20.592
+C++,gcc,int32,100000,"up-then-down",std::sort,51.143
+C++,gcc,int32,100000,"up-then-down",Timsort,1.398
+C++,gcc,int32,100000,"sorted + random tail",Prefix Pivot Sort,3.231
+C++,gcc,int32,100000,"sorted + random tail",Prefix Pivot Sort + radix,3.079
+C++,gcc,int32,100000,"sorted + random tail",pdqsort,16.532
+C++,gcc,int32,100000,"sorted + random tail",std::sort,29.999
+C++,gcc,int32,100000,"sorted + random tail",Timsort,5.246
+C++,gcc,int32,100000,"sorted, big first",Prefix Pivot Sort,0.520
+C++,gcc,int32,100000,"sorted, big first",Prefix Pivot Sort + radix,0.475
+C++,gcc,int32,100000,"sorted, big first",pdqsort,5.386
+C++,gcc,int32,100000,"sorted, big first",std::sort,4.195
+C++,gcc,int32,100000,"sorted, big first",Timsort,0.404
+C++,gcc,int32,100000,"3 runs (up/down/up)",Prefix Pivot Sort,1.199
+C++,gcc,int32,100000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,1.146
+C++,gcc,int32,100000,"3 runs (up/down/up)",pdqsort,17.209
+C++,gcc,int32,100000,"3 runs (up/down/up)",std::sort,33.273
+C++,gcc,int32,100000,"3 runs (up/down/up)",Timsort,2.190
+C++,gcc,int32,100000,"random head + sorted",Prefix Pivot Sort,5.587
+C++,gcc,int32,100000,"random head + sorted",Prefix Pivot Sort + radix,5.509
+C++,gcc,int32,100000,"random head + sorted",pdqsort,24.451
+C++,gcc,int32,100000,"random head + sorted",std::sort,27.405
+C++,gcc,int32,100000,"random head + sorted",Timsort,9.449
+C++,gcc,int32,100000,"reversed, equal keys",Prefix Pivot Sort,1.322
+C++,gcc,int32,100000,"reversed, equal keys",Prefix Pivot Sort + radix,1.233
+C++,gcc,int32,100000,"reversed, equal keys",pdqsort,2.006
+C++,gcc,int32,100000,"reversed, equal keys",std::sort,6.346
+C++,gcc,int32,100000,"reversed, equal keys",Timsort,9.840
+C++,gcc,int32,1000000,"random",Prefix Pivot Sort,23.561
+C++,gcc,int32,1000000,"random",Prefix Pivot Sort + radix,16.079
+C++,gcc,int32,1000000,"random",pdqsort,23.782
+C++,gcc,int32,1000000,"random",std::sort,58.954
+C++,gcc,int32,1000000,"random",Timsort,89.306
+C++,gcc,int32,1000000,"sorted",Prefix Pivot Sort,0.634
+C++,gcc,int32,1000000,"sorted",Prefix Pivot Sort + radix,0.550
+C++,gcc,int32,1000000,"sorted",pdqsort,0.858
+C++,gcc,int32,1000000,"sorted",std::sort,9.827
+C++,gcc,int32,1000000,"sorted",Timsort,0.670
+C++,gcc,int32,1000000,"reversed",Prefix Pivot Sort,0.922
+C++,gcc,int32,1000000,"reversed",Prefix Pivot Sort + radix,0.979
+C++,gcc,int32,1000000,"reversed",pdqsort,2.036
+C++,gcc,int32,1000000,"reversed",std::sort,7.674
+C++,gcc,int32,1000000,"reversed",Timsort,1.182
+C++,gcc,int32,1000000,"nearly sorted (1%)",Prefix Pivot Sort,11.372
+C++,gcc,int32,1000000,"nearly sorted (1%)",Prefix Pivot Sort + radix,11.962
+C++,gcc,int32,1000000,"nearly sorted (1%)",pdqsort,12.031
+C++,gcc,int32,1000000,"nearly sorted (1%)",std::sort,14.652
+C++,gcc,int32,1000000,"nearly sorted (1%)",Timsort,11.184
+C++,gcc,int32,1000000,"few distinct (4)",Prefix Pivot Sort,2.747
+C++,gcc,int32,1000000,"few distinct (4)",Prefix Pivot Sort + radix,2.833
+C++,gcc,int32,1000000,"few distinct (4)",pdqsort,3.636
+C++,gcc,int32,1000000,"few distinct (4)",std::sort,20.840
+C++,gcc,int32,1000000,"few distinct (4)",Timsort,41.014
+C++,gcc,int32,1000000,"up-then-down",Prefix Pivot Sort,1.749
+C++,gcc,int32,1000000,"up-then-down",Prefix Pivot Sort + radix,1.218
+C++,gcc,int32,1000000,"up-then-down",pdqsort,25.549
+C++,gcc,int32,1000000,"up-then-down",std::sort,58.081
+C++,gcc,int32,1000000,"up-then-down",Timsort,2.275
+C++,gcc,int32,1000000,"sorted + random tail",Prefix Pivot Sort,3.239
+C++,gcc,int32,1000000,"sorted + random tail",Prefix Pivot Sort + radix,3.196
+C++,gcc,int32,1000000,"sorted + random tail",pdqsort,19.275
+C++,gcc,int32,1000000,"sorted + random tail",std::sort,42.653
+C++,gcc,int32,1000000,"sorted + random tail",Timsort,5.796
+C++,gcc,int32,1000000,"sorted, big first",Prefix Pivot Sort,0.511
+C++,gcc,int32,1000000,"sorted, big first",Prefix Pivot Sort + radix,0.484
+C++,gcc,int32,1000000,"sorted, big first",pdqsort,6.710
+C++,gcc,int32,1000000,"sorted, big first",std::sort,4.714
+C++,gcc,int32,1000000,"sorted, big first",Timsort,0.527
+C++,gcc,int32,1000000,"3 runs (up/down/up)",Prefix Pivot Sort,1.164
+C++,gcc,int32,1000000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,1.138
+C++,gcc,int32,1000000,"3 runs (up/down/up)",pdqsort,17.079
+C++,gcc,int32,1000000,"3 runs (up/down/up)",std::sort,38.222
+C++,gcc,int32,1000000,"3 runs (up/down/up)",Timsort,1.578
+C++,gcc,int32,1000000,"random head + sorted",Prefix Pivot Sort,4.814
+C++,gcc,int32,1000000,"random head + sorted",Prefix Pivot Sort + radix,4.653
+C++,gcc,int32,1000000,"random head + sorted",pdqsort,20.983
+C++,gcc,int32,1000000,"random head + sorted",std::sort,27.781
+C++,gcc,int32,1000000,"random head + sorted",Timsort,9.611
+C++,gcc,int32,1000000,"reversed, equal keys",Prefix Pivot Sort,0.700
+C++,gcc,int32,1000000,"reversed, equal keys",Prefix Pivot Sort + radix,0.651
+C++,gcc,int32,1000000,"reversed, equal keys",pdqsort,1.426
+C++,gcc,int32,1000000,"reversed, equal keys",std::sort,5.757
+C++,gcc,int32,1000000,"reversed, equal keys",Timsort,10.063
+C++,gcc,double,1000,"random",Prefix Pivot Sort,18.038
+C++,gcc,double,1000,"random",pdqsort,17.015
+C++,gcc,double,1000,"random",std::sort,31.562
+C++,gcc,double,1000,"random",Timsort,49.768
+C++,gcc,double,1000,"sorted",Prefix Pivot Sort,0.419
+C++,gcc,double,1000,"sorted",pdqsort,0.713
+C++,gcc,double,1000,"sorted",std::sort,4.152
+C++,gcc,double,1000,"sorted",Timsort,0.421
+C++,gcc,double,1000,"reversed",Prefix Pivot Sort,0.653
+C++,gcc,double,1000,"reversed",pdqsort,1.631
+C++,gcc,double,1000,"reversed",std::sort,3.233
+C++,gcc,double,1000,"reversed",Timsort,0.675
+C++,gcc,double,1000,"nearly sorted (1%)",Prefix Pivot Sort,3.616
+C++,gcc,double,1000,"nearly sorted (1%)",pdqsort,3.855
+C++,gcc,double,1000,"nearly sorted (1%)",std::sort,4.893
+C++,gcc,double,1000,"nearly sorted (1%)",Timsort,5.484
+C++,gcc,double,1000,"few distinct (4)",Prefix Pivot Sort,2.470
+C++,gcc,double,1000,"few distinct (4)",pdqsort,2.968
+C++,gcc,double,1000,"few distinct (4)",std::sort,12.055
+C++,gcc,double,1000,"few distinct (4)",Timsort,28.743
+C++,gcc,double,1000,"up-then-down",Prefix Pivot Sort,1.419
+C++,gcc,double,1000,"up-then-down",pdqsort,10.521
+C++,gcc,double,1000,"up-then-down",std::sort,10.439
+C++,gcc,double,1000,"up-then-down",Timsort,1.212
+C++,gcc,double,1000,"sorted + random tail",Prefix Pivot Sort,2.563
+C++,gcc,double,1000,"sorted + random tail",pdqsort,12.749
+C++,gcc,double,1000,"sorted + random tail",std::sort,19.208
+C++,gcc,double,1000,"sorted + random tail",Timsort,3.283
+C++,gcc,double,1000,"sorted, big first",Prefix Pivot Sort,0.659
+C++,gcc,double,1000,"sorted, big first",pdqsort,4.988
+C++,gcc,double,1000,"sorted, big first",std::sort,3.115
+C++,gcc,double,1000,"sorted, big first",Timsort,0.875
+C++,gcc,double,1000,"3 runs (up/down/up)",Prefix Pivot Sort,1.332
+C++,gcc,double,1000,"3 runs (up/down/up)",pdqsort,8.615
+C++,gcc,double,1000,"3 runs (up/down/up)",std::sort,6.542
+C++,gcc,double,1000,"3 runs (up/down/up)",Timsort,1.079
+C++,gcc,double,1000,"random head + sorted",Prefix Pivot Sort,3.896
+C++,gcc,double,1000,"random head + sorted",pdqsort,13.315
+C++,gcc,double,1000,"random head + sorted",std::sort,15.765
+C++,gcc,double,1000,"random head + sorted",Timsort,6.091
+C++,gcc,double,1000,"reversed, equal keys",Prefix Pivot Sort,0.660
+C++,gcc,double,1000,"reversed, equal keys",pdqsort,2.559
+C++,gcc,double,1000,"reversed, equal keys",std::sort,3.793
+C++,gcc,double,1000,"reversed, equal keys",Timsort,8.866
+C++,gcc,double,100000,"random",Prefix Pivot Sort,25.207
+C++,gcc,double,100000,"random",pdqsort,23.917
+C++,gcc,double,100000,"random",std::sort,52.781
+C++,gcc,double,100000,"random",Timsort,78.095
+C++,gcc,double,100000,"sorted",Prefix Pivot Sort,0.927
+C++,gcc,double,100000,"sorted",pdqsort,0.945
+C++,gcc,double,100000,"sorted",std::sort,7.610
+C++,gcc,double,100000,"sorted",Timsort,0.854
+C++,gcc,double,100000,"reversed",Prefix Pivot Sort,1.131
+C++,gcc,double,100000,"reversed",pdqsort,1.654
+C++,gcc,double,100000,"reversed",std::sort,5.724
+C++,gcc,double,100000,"reversed",Timsort,1.267
+C++,gcc,double,100000,"nearly sorted (1%)",Prefix Pivot Sort,7.756
+C++,gcc,double,100000,"nearly sorted (1%)",pdqsort,8.894
+C++,gcc,double,100000,"nearly sorted (1%)",std::sort,9.185
+C++,gcc,double,100000,"nearly sorted (1%)",Timsort,7.448
+C++,gcc,double,100000,"few distinct (4)",Prefix Pivot Sort,3.933
+C++,gcc,double,100000,"few distinct (4)",pdqsort,3.929
+C++,gcc,double,100000,"few distinct (4)",std::sort,14.604
+C++,gcc,double,100000,"few distinct (4)",Timsort,31.016
+C++,gcc,double,100000,"up-then-down",Prefix Pivot Sort,2.251
+C++,gcc,double,100000,"up-then-down",pdqsort,24.986
+C++,gcc,double,100000,"up-then-down",std::sort,57.939
+C++,gcc,double,100000,"up-then-down",Timsort,2.245
+C++,gcc,double,100000,"sorted + random tail",Prefix Pivot Sort,4.372
+C++,gcc,double,100000,"sorted + random tail",pdqsort,20.176
+C++,gcc,double,100000,"sorted + random tail",std::sort,33.309
+C++,gcc,double,100000,"sorted + random tail",Timsort,6.427
+C++,gcc,double,100000,"sorted, big first",Prefix Pivot Sort,1.096
+C++,gcc,double,100000,"sorted, big first",pdqsort,7.324
+C++,gcc,double,100000,"sorted, big first",std::sort,5.745
+C++,gcc,double,100000,"sorted, big first",Timsort,1.019
+C++,gcc,double,100000,"3 runs (up/down/up)",Prefix Pivot Sort,1.860
+C++,gcc,double,100000,"3 runs (up/down/up)",pdqsort,18.755
+C++,gcc,double,100000,"3 runs (up/down/up)",std::sort,36.847
+C++,gcc,double,100000,"3 runs (up/down/up)",Timsort,1.862
+C++,gcc,double,100000,"random head + sorted",Prefix Pivot Sort,5.696
+C++,gcc,double,100000,"random head + sorted",pdqsort,21.156
+C++,gcc,double,100000,"random head + sorted",std::sort,24.876
+C++,gcc,double,100000,"random head + sorted",Timsort,9.203
+C++,gcc,double,100000,"reversed, equal keys",Prefix Pivot Sort,1.520
+C++,gcc,double,100000,"reversed, equal keys",pdqsort,2.334
+C++,gcc,double,100000,"reversed, equal keys",std::sort,6.756
+C++,gcc,double,100000,"reversed, equal keys",Timsort,10.353
+C++,gcc,double,1000000,"random",Prefix Pivot Sort,30.163
+C++,gcc,double,1000000,"random",pdqsort,28.832
+C++,gcc,double,1000000,"random",std::sort,67.852
+C++,gcc,double,1000000,"random",Timsort,99.588
+C++,gcc,double,1000000,"sorted",Prefix Pivot Sort,1.069
+C++,gcc,double,1000000,"sorted",pdqsort,1.886
+C++,gcc,double,1000000,"sorted",std::sort,14.226
+C++,gcc,double,1000000,"sorted",Timsort,1.235
+C++,gcc,double,1000000,"reversed",Prefix Pivot Sort,1.264
+C++,gcc,double,1000000,"reversed",pdqsort,2.457
+C++,gcc,double,1000000,"reversed",std::sort,7.966
+C++,gcc,double,1000000,"reversed",Timsort,1.510
+C++,gcc,double,1000000,"nearly sorted (1%)",Prefix Pivot Sort,9.543
+C++,gcc,double,1000000,"nearly sorted (1%)",pdqsort,11.929
+C++,gcc,double,1000000,"nearly sorted (1%)",std::sort,12.564
+C++,gcc,double,1000000,"nearly sorted (1%)",Timsort,11.140
+C++,gcc,double,1000000,"few distinct (4)",Prefix Pivot Sort,3.628
+C++,gcc,double,1000000,"few distinct (4)",pdqsort,3.401
+C++,gcc,double,1000000,"few distinct (4)",std::sort,16.415
+C++,gcc,double,1000000,"few distinct (4)",Timsort,32.938
+C++,gcc,double,1000000,"up-then-down",Prefix Pivot Sort,1.747
+C++,gcc,double,1000000,"up-then-down",pdqsort,29.603
+C++,gcc,double,1000000,"up-then-down",std::sort,66.487
+C++,gcc,double,1000000,"up-then-down",Timsort,2.666
+C++,gcc,double,1000000,"sorted + random tail",Prefix Pivot Sort,4.301
+C++,gcc,double,1000000,"sorted + random tail",pdqsort,24.237
+C++,gcc,double,1000000,"sorted + random tail",std::sort,48.472
+C++,gcc,double,1000000,"sorted + random tail",Timsort,6.594
+C++,gcc,double,1000000,"sorted, big first",Prefix Pivot Sort,0.767
+C++,gcc,double,1000000,"sorted, big first",pdqsort,9.014
+C++,gcc,double,1000000,"sorted, big first",std::sort,7.054
+C++,gcc,double,1000000,"sorted, big first",Timsort,0.850
+C++,gcc,double,1000000,"3 runs (up/down/up)",Prefix Pivot Sort,1.892
+C++,gcc,double,1000000,"3 runs (up/down/up)",pdqsort,21.460
+C++,gcc,double,1000000,"3 runs (up/down/up)",std::sort,45.277
+C++,gcc,double,1000000,"3 runs (up/down/up)",Timsort,2.413
+C++,gcc,double,1000000,"random head + sorted",Prefix Pivot Sort,6.580
+C++,gcc,double,1000000,"random head + sorted",pdqsort,25.682
+C++,gcc,double,1000000,"random head + sorted",std::sort,30.590
+C++,gcc,double,1000000,"random head + sorted",Timsort,11.135
+C++,gcc,double,1000000,"reversed, equal keys",Prefix Pivot Sort,1.421
+C++,gcc,double,1000000,"reversed, equal keys",pdqsort,2.561
+C++,gcc,double,1000000,"reversed, equal keys",std::sort,8.111
+C++,gcc,double,1000000,"reversed, equal keys",Timsort,13.703
+C++,gcc,struct (32 bytes),1000,"random",Prefix Pivot Sort,19.104
+C++,gcc,struct (32 bytes),1000,"random",pdqsort,29.511
+C++,gcc,struct (32 bytes),1000,"random",std::sort,32.717
+C++,gcc,struct (32 bytes),1000,"random",Timsort,51.171
+C++,gcc,struct (32 bytes),1000,"sorted",Prefix Pivot Sort,1.311
+C++,gcc,struct (32 bytes),1000,"sorted",pdqsort,1.684
+C++,gcc,struct (32 bytes),1000,"sorted",std::sort,5.508
+C++,gcc,struct (32 bytes),1000,"sorted",Timsort,1.356
+C++,gcc,struct (32 bytes),1000,"reversed",Prefix Pivot Sort,1.696
+C++,gcc,struct (32 bytes),1000,"reversed",pdqsort,1.873
+C++,gcc,struct (32 bytes),1000,"reversed",std::sort,4.323
+C++,gcc,struct (32 bytes),1000,"reversed",Timsort,1.830
+C++,gcc,struct (32 bytes),1000,"nearly sorted (1%)",Prefix Pivot Sort,4.472
+C++,gcc,struct (32 bytes),1000,"nearly sorted (1%)",pdqsort,3.680
+C++,gcc,struct (32 bytes),1000,"nearly sorted (1%)",std::sort,6.229
+C++,gcc,struct (32 bytes),1000,"nearly sorted (1%)",Timsort,6.761
+C++,gcc,struct (32 bytes),1000,"few distinct (4)",Prefix Pivot Sort,3.948
+C++,gcc,struct (32 bytes),1000,"few distinct (4)",pdqsort,7.240
+C++,gcc,struct (32 bytes),1000,"few distinct (4)",std::sort,13.308
+C++,gcc,struct (32 bytes),1000,"few distinct (4)",Timsort,31.690
+C++,gcc,struct (32 bytes),1000,"up-then-down",Prefix Pivot Sort,3.539
+C++,gcc,struct (32 bytes),1000,"up-then-down",pdqsort,7.170
+C++,gcc,struct (32 bytes),1000,"up-then-down",std::sort,15.448
+C++,gcc,struct (32 bytes),1000,"up-then-down",Timsort,2.972
+C++,gcc,struct (32 bytes),1000,"sorted + random tail",Prefix Pivot Sort,3.451
+C++,gcc,struct (32 bytes),1000,"sorted + random tail",pdqsort,12.696
+C++,gcc,struct (32 bytes),1000,"sorted + random tail",std::sort,21.653
+C++,gcc,struct (32 bytes),1000,"sorted + random tail",Timsort,4.436
+C++,gcc,struct (32 bytes),1000,"sorted, big first",Prefix Pivot Sort,1.675
+C++,gcc,struct (32 bytes),1000,"sorted, big first",pdqsort,5.083
+C++,gcc,struct (32 bytes),1000,"sorted, big first",std::sort,4.229
+C++,gcc,struct (32 bytes),1000,"sorted, big first",Timsort,2.048
+C++,gcc,struct (32 bytes),1000,"3 runs (up/down/up)",Prefix Pivot Sort,3.013
+C++,gcc,struct (32 bytes),1000,"3 runs (up/down/up)",pdqsort,5.658
+C++,gcc,struct (32 bytes),1000,"3 runs (up/down/up)",std::sort,8.098
+C++,gcc,struct (32 bytes),1000,"3 runs (up/down/up)",Timsort,2.335
+C++,gcc,struct (32 bytes),1000,"random head + sorted",Prefix Pivot Sort,5.517
+C++,gcc,struct (32 bytes),1000,"random head + sorted",pdqsort,14.785
+C++,gcc,struct (32 bytes),1000,"random head + sorted",std::sort,17.604
+C++,gcc,struct (32 bytes),1000,"random head + sorted",Timsort,7.408
+C++,gcc,struct (32 bytes),1000,"reversed, equal keys",Prefix Pivot Sort,1.813
+C++,gcc,struct (32 bytes),1000,"reversed, equal keys",pdqsort,2.713
+C++,gcc,struct (32 bytes),1000,"reversed, equal keys",std::sort,4.873
+C++,gcc,struct (32 bytes),1000,"reversed, equal keys",Timsort,14.517
+C++,gcc,struct (32 bytes),100000,"random",Prefix Pivot Sort,29.358
+C++,gcc,struct (32 bytes),100000,"random",pdqsort,54.336
+C++,gcc,struct (32 bytes),100000,"random",std::sort,58.204
+C++,gcc,struct (32 bytes),100000,"random",Timsort,86.393
+C++,gcc,struct (32 bytes),100000,"sorted",Prefix Pivot Sort,1.900
+C++,gcc,struct (32 bytes),100000,"sorted",pdqsort,3.572
+C++,gcc,struct (32 bytes),100000,"sorted",std::sort,11.230
+C++,gcc,struct (32 bytes),100000,"sorted",Timsort,2.010
+C++,gcc,struct (32 bytes),100000,"reversed",Prefix Pivot Sort,3.963
+C++,gcc,struct (32 bytes),100000,"reversed",pdqsort,3.841
+C++,gcc,struct (32 bytes),100000,"reversed",std::sort,9.492
+C++,gcc,struct (32 bytes),100000,"reversed",Timsort,4.068
+C++,gcc,struct (32 bytes),100000,"nearly sorted (1%)",Prefix Pivot Sort,10.152
+C++,gcc,struct (32 bytes),100000,"nearly sorted (1%)",pdqsort,7.982
+C++,gcc,struct (32 bytes),100000,"nearly sorted (1%)",std::sort,12.861
+C++,gcc,struct (32 bytes),100000,"nearly sorted (1%)",Timsort,16.408
+C++,gcc,struct (32 bytes),100000,"few distinct (4)",Prefix Pivot Sort,7.579
+C++,gcc,struct (32 bytes),100000,"few distinct (4)",pdqsort,9.889
+C++,gcc,struct (32 bytes),100000,"few distinct (4)",std::sort,20.915
+C++,gcc,struct (32 bytes),100000,"few distinct (4)",Timsort,40.246
+C++,gcc,struct (32 bytes),100000,"up-then-down",Prefix Pivot Sort,9.531
+C++,gcc,struct (32 bytes),100000,"up-then-down",pdqsort,26.106
+C++,gcc,struct (32 bytes),100000,"up-then-down",std::sort,85.115
+C++,gcc,struct (32 bytes),100000,"up-then-down",Timsort,7.271
+C++,gcc,struct (32 bytes),100000,"sorted + random tail",Prefix Pivot Sort,8.307
+C++,gcc,struct (32 bytes),100000,"sorted + random tail",pdqsort,22.909
+C++,gcc,struct (32 bytes),100000,"sorted + random tail",std::sort,41.624
+C++,gcc,struct (32 bytes),100000,"sorted + random tail",Timsort,8.906
+C++,gcc,struct (32 bytes),100000,"sorted, big first",Prefix Pivot Sort,3.931
+C++,gcc,struct (32 bytes),100000,"sorted, big first",pdqsort,9.349
+C++,gcc,struct (32 bytes),100000,"sorted, big first",std::sort,10.840
+C++,gcc,struct (32 bytes),100000,"sorted, big first",Timsort,4.187
+C++,gcc,struct (32 bytes),100000,"3 runs (up/down/up)",Prefix Pivot Sort,6.558
+C++,gcc,struct (32 bytes),100000,"3 runs (up/down/up)",pdqsort,19.844
+C++,gcc,struct (32 bytes),100000,"3 runs (up/down/up)",std::sort,44.229
+C++,gcc,struct (32 bytes),100000,"3 runs (up/down/up)",Timsort,7.435
+C++,gcc,struct (32 bytes),100000,"random head + sorted",Prefix Pivot Sort,8.695
+C++,gcc,struct (32 bytes),100000,"random head + sorted",pdqsort,25.888
+C++,gcc,struct (32 bytes),100000,"random head + sorted",std::sort,30.992
+C++,gcc,struct (32 bytes),100000,"random head + sorted",Timsort,12.306
+C++,gcc,struct (32 bytes),100000,"reversed, equal keys",Prefix Pivot Sort,4.064
+C++,gcc,struct (32 bytes),100000,"reversed, equal keys",pdqsort,4.364
+C++,gcc,struct (32 bytes),100000,"reversed, equal keys",std::sort,10.727
+C++,gcc,struct (32 bytes),100000,"reversed, equal keys",Timsort,27.367
+C++,gcc,struct (32 bytes),1000000,"random",Prefix Pivot Sort,39.752
+C++,gcc,struct (32 bytes),1000000,"random",pdqsort,69.892
+C++,gcc,struct (32 bytes),1000000,"random",std::sort,74.552
+C++,gcc,struct (32 bytes),1000000,"random",Timsort,116.931
+C++,gcc,struct (32 bytes),1000000,"sorted",Prefix Pivot Sort,3.297
+C++,gcc,struct (32 bytes),1000000,"sorted",pdqsort,5.675
+C++,gcc,struct (32 bytes),1000000,"sorted",std::sort,20.873
+C++,gcc,struct (32 bytes),1000000,"sorted",Timsort,2.871
+C++,gcc,struct (32 bytes),1000000,"reversed",Prefix Pivot Sort,4.139
+C++,gcc,struct (32 bytes),1000000,"reversed",pdqsort,6.275
+C++,gcc,struct (32 bytes),1000000,"reversed",std::sort,14.835
+C++,gcc,struct (32 bytes),1000000,"reversed",Timsort,4.439
+C++,gcc,struct (32 bytes),1000000,"nearly sorted (1%)",Prefix Pivot Sort,15.605
+C++,gcc,struct (32 bytes),1000000,"nearly sorted (1%)",pdqsort,12.712
+C++,gcc,struct (32 bytes),1000000,"nearly sorted (1%)",std::sort,19.348
+C++,gcc,struct (32 bytes),1000000,"nearly sorted (1%)",Timsort,28.700
+C++,gcc,struct (32 bytes),1000000,"few distinct (4)",Prefix Pivot Sort,9.016
+C++,gcc,struct (32 bytes),1000000,"few distinct (4)",pdqsort,13.221
+C++,gcc,struct (32 bytes),1000000,"few distinct (4)",std::sort,29.696
+C++,gcc,struct (32 bytes),1000000,"few distinct (4)",Timsort,55.177
+C++,gcc,struct (32 bytes),1000000,"up-then-down",Prefix Pivot Sort,9.137
+C++,gcc,struct (32 bytes),1000000,"up-then-down",pdqsort,35.442
+C++,gcc,struct (32 bytes),1000000,"up-then-down",std::sort,105.927
+C++,gcc,struct (32 bytes),1000000,"up-then-down",Timsort,9.681
+C++,gcc,struct (32 bytes),1000000,"sorted + random tail",Prefix Pivot Sort,8.582
+C++,gcc,struct (32 bytes),1000000,"sorted + random tail",pdqsort,31.066
+C++,gcc,struct (32 bytes),1000000,"sorted + random tail",std::sort,88.564
+C++,gcc,struct (32 bytes),1000000,"sorted + random tail",Timsort,11.761
+C++,gcc,struct (32 bytes),1000000,"sorted, big first",Prefix Pivot Sort,4.742
+C++,gcc,struct (32 bytes),1000000,"sorted, big first",pdqsort,15.412
+C++,gcc,struct (32 bytes),1000000,"sorted, big first",std::sort,15.549
+C++,gcc,struct (32 bytes),1000000,"sorted, big first",Timsort,4.755
+C++,gcc,struct (32 bytes),1000000,"3 runs (up/down/up)",Prefix Pivot Sort,10.697
+C++,gcc,struct (32 bytes),1000000,"3 runs (up/down/up)",pdqsort,27.037
+C++,gcc,struct (32 bytes),1000000,"3 runs (up/down/up)",std::sort,69.880
+C++,gcc,struct (32 bytes),1000000,"3 runs (up/down/up)",Timsort,10.194
+C++,gcc,struct (32 bytes),1000000,"random head + sorted",Prefix Pivot Sort,11.827
+C++,gcc,struct (32 bytes),1000000,"random head + sorted",pdqsort,36.222
+C++,gcc,struct (32 bytes),1000000,"random head + sorted",std::sort,45.380
+C++,gcc,struct (32 bytes),1000000,"random head + sorted",Timsort,17.587
+C++,gcc,struct (32 bytes),1000000,"reversed, equal keys",Prefix Pivot Sort,4.190
+C++,gcc,struct (32 bytes),1000000,"reversed, equal keys",pdqsort,7.046
+C++,gcc,struct (32 bytes),1000000,"reversed, equal keys",std::sort,16.293
+C++,gcc,struct (32 bytes),1000000,"reversed, equal keys",Timsort,44.429
+C++,gcc,string,1000,"random",Prefix Pivot Sort,98.141
+C++,gcc,string,1000,"random",pdqsort,122.281
+C++,gcc,string,1000,"random",std::sort,128.552
+C++,gcc,string,1000,"random",Timsort,157.421
+C++,gcc,string,1000,"sorted",Prefix Pivot Sort,1.670
+C++,gcc,string,1000,"sorted",pdqsort,3.686
+C++,gcc,string,1000,"sorted",std::sort,43.061
+C++,gcc,string,1000,"sorted",Timsort,1.693
+C++,gcc,string,1000,"reversed",Prefix Pivot Sort,5.035
+C++,gcc,string,1000,"reversed",pdqsort,9.616
+C++,gcc,string,1000,"reversed",std::sort,42.750
+C++,gcc,string,1000,"reversed",Timsort,5.213
+C++,gcc,string,1000,"nearly sorted (1%)",Prefix Pivot Sort,13.311
+C++,gcc,string,1000,"nearly sorted (1%)",pdqsort,14.491
+C++,gcc,string,1000,"nearly sorted (1%)",std::sort,44.604
+C++,gcc,string,1000,"nearly sorted (1%)",Timsort,22.823
+C++,gcc,string,1000,"few distinct (4)",Prefix Pivot Sort,23.940
+C++,gcc,string,1000,"few distinct (4)",pdqsort,25.942
+C++,gcc,string,1000,"few distinct (4)",std::sort,71.490
+C++,gcc,string,1000,"few distinct (4)",Timsort,94.173
+C++,gcc,string,1000,"up-then-down",Prefix Pivot Sort,10.704
+C++,gcc,string,1000,"up-then-down",pdqsort,79.313
+C++,gcc,string,1000,"up-then-down",std::sort,109.083
+C++,gcc,string,1000,"up-then-down",Timsort,9.236
+C++,gcc,string,1000,"sorted + random tail",Prefix Pivot Sort,12.142
+C++,gcc,string,1000,"sorted + random tail",pdqsort,81.580
+C++,gcc,string,1000,"sorted + random tail",std::sort,101.807
+C++,gcc,string,1000,"sorted + random tail",Timsort,11.764
+C++,gcc,string,1000,"sorted, big first",Prefix Pivot Sort,4.355
+C++,gcc,string,1000,"sorted, big first",pdqsort,38.173
+C++,gcc,string,1000,"sorted, big first",std::sort,38.069
+C++,gcc,string,1000,"sorted, big first",Timsort,4.762
+C++,gcc,string,1000,"3 runs (up/down/up)",Prefix Pivot Sort,9.613
+C++,gcc,string,1000,"3 runs (up/down/up)",pdqsort,65.169
+C++,gcc,string,1000,"3 runs (up/down/up)",std::sort,72.666
+C++,gcc,string,1000,"3 runs (up/down/up)",Timsort,9.334
+C++,gcc,string,1000,"random head + sorted",Prefix Pivot Sort,18.222
+C++,gcc,string,1000,"random head + sorted",pdqsort,74.463
+C++,gcc,string,1000,"random head + sorted",std::sort,76.981
+C++,gcc,string,1000,"random head + sorted",Timsort,21.990
+C++,gcc,string,1000,"reversed, equal keys",Prefix Pivot Sort,5.582
+C++,gcc,string,1000,"reversed, equal keys",pdqsort,15.264
+C++,gcc,string,1000,"reversed, equal keys",std::sort,44.496
+C++,gcc,string,1000,"reversed, equal keys",Timsort,105.264
+C++,gcc,string,100000,"random",Prefix Pivot Sort,123.442
+C++,gcc,string,100000,"random",pdqsort,182.904
+C++,gcc,string,100000,"random",std::sort,185.926
+C++,gcc,string,100000,"random",Timsort,253.396
+C++,gcc,string,100000,"sorted",Prefix Pivot Sort,5.415
+C++,gcc,string,100000,"sorted",pdqsort,8.046
+C++,gcc,string,100000,"sorted",std::sort,68.928
+C++,gcc,string,100000,"sorted",Timsort,5.013
+C++,gcc,string,100000,"reversed",Prefix Pivot Sort,9.698
+C++,gcc,string,100000,"reversed",pdqsort,13.110
+C++,gcc,string,100000,"reversed",std::sort,58.466
+C++,gcc,string,100000,"reversed",Timsort,9.737
+C++,gcc,string,100000,"nearly sorted (1%)",Prefix Pivot Sort,31.507
+C++,gcc,string,100000,"nearly sorted (1%)",pdqsort,31.211
+C++,gcc,string,100000,"nearly sorted (1%)",std::sort,71.777
+C++,gcc,string,100000,"nearly sorted (1%)",Timsort,58.014
+C++,gcc,string,100000,"few distinct (4)",Prefix Pivot Sort,24.309
+C++,gcc,string,100000,"few distinct (4)",pdqsort,24.915
+C++,gcc,string,100000,"few distinct (4)",std::sort,108.028
+C++,gcc,string,100000,"few distinct (4)",Timsort,120.404
+C++,gcc,string,100000,"up-then-down",Prefix Pivot Sort,17.357
+C++,gcc,string,100000,"up-then-down",pdqsort,133.281
+C++,gcc,string,100000,"up-then-down",std::sort,218.271
+C++,gcc,string,100000,"up-then-down",Timsort,18.710
+C++,gcc,string,100000,"sorted + random tail",Prefix Pivot Sort,22.982
+C++,gcc,string,100000,"sorted + random tail",pdqsort,107.707
+C++,gcc,string,100000,"sorted + random tail",std::sort,148.600
+C++,gcc,string,100000,"sorted + random tail",Timsort,23.082
+C++,gcc,string,100000,"sorted, big first",Prefix Pivot Sort,7.698
+C++,gcc,string,100000,"sorted, big first",pdqsort,51.767
+C++,gcc,string,100000,"sorted, big first",std::sort,56.066
+C++,gcc,string,100000,"sorted, big first",Timsort,8.736
+C++,gcc,string,100000,"3 runs (up/down/up)",Prefix Pivot Sort,13.557
+C++,gcc,string,100000,"3 runs (up/down/up)",pdqsort,99.544
+C++,gcc,string,100000,"3 runs (up/down/up)",std::sort,152.100
+C++,gcc,string,100000,"3 runs (up/down/up)",Timsort,14.250
+C++,gcc,string,100000,"random head + sorted",Prefix Pivot Sort,25.315
+C++,gcc,string,100000,"random head + sorted",pdqsort,113.198
+C++,gcc,string,100000,"random head + sorted",std::sort,122.267
+C++,gcc,string,100000,"random head + sorted",Timsort,32.999
+C++,gcc,string,100000,"reversed, equal keys",Prefix Pivot Sort,9.594
+C++,gcc,string,100000,"reversed, equal keys",pdqsort,16.814
+C++,gcc,string,100000,"reversed, equal keys",std::sort,62.560
+C++,gcc,string,100000,"reversed, equal keys",Timsort,127.074

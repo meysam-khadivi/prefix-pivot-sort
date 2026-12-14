@@ -1,0 +1,20 @@
+[package]
+name = "prefix-pivot-sort"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.88"
+authors = ["Meysam Khadivi Boroujeni <meysam.khadivi@yahoo.com>"]
+description = "Prefix Pivot Sort: an adaptive, in-place, unstable sort (quick sort with a sorted-prefix pivot, run detection and galloping merges)"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/meysam-khadivi/prefix-pivot-sort"
+readme = "README.md"
+keywords = ["sort", "sorting", "quicksort", "adaptive", "algorithm"]
+categories = ["algorithms"]
+include = ["src/**", "tests/**", "examples/**", "README.md", "LICENSE-MIT", "LICENSE-APACHE"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = true

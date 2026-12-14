@@ -1,0 +1,397 @@
+lang,compiler,type,n,pattern,algo,ns_per_element
+Go,go,int32,1000,"random",Prefix Pivot Sort,20.633
+Go,go,int32,1000,"random",Prefix Pivot Sort + radix,20.609
+Go,go,int32,1000,"random",slices.Sort (pdqsort),37.366
+Go,go,int32,1000,"random",slices.SortStableFunc,108.680
+Go,go,int32,1000,"sorted",Prefix Pivot Sort,0.546
+Go,go,int32,1000,"sorted",Prefix Pivot Sort + radix,0.545
+Go,go,int32,1000,"sorted",slices.Sort (pdqsort),0.540
+Go,go,int32,1000,"sorted",slices.SortStableFunc,3.411
+Go,go,int32,1000,"reversed",Prefix Pivot Sort,0.696
+Go,go,int32,1000,"reversed",Prefix Pivot Sort + radix,0.677
+Go,go,int32,1000,"reversed",slices.Sort (pdqsort),0.812
+Go,go,int32,1000,"reversed",slices.SortStableFunc,26.977
+Go,go,int32,1000,"nearly sorted (1%)",Prefix Pivot Sort,4.553
+Go,go,int32,1000,"nearly sorted (1%)",Prefix Pivot Sort + radix,4.476
+Go,go,int32,1000,"nearly sorted (1%)",slices.Sort (pdqsort),8.022
+Go,go,int32,1000,"nearly sorted (1%)",slices.SortStableFunc,12.452
+Go,go,int32,1000,"few distinct (4)",Prefix Pivot Sort,3.415
+Go,go,int32,1000,"few distinct (4)",Prefix Pivot Sort + radix,3.318
+Go,go,int32,1000,"few distinct (4)",slices.Sort (pdqsort),7.868
+Go,go,int32,1000,"few distinct (4)",slices.SortStableFunc,51.418
+Go,go,int32,1000,"up-then-down",Prefix Pivot Sort,2.582
+Go,go,int32,1000,"up-then-down",Prefix Pivot Sort + radix,2.468
+Go,go,int32,1000,"up-then-down",slices.Sort (pdqsort),8.396
+Go,go,int32,1000,"up-then-down",slices.SortStableFunc,26.509
+Go,go,int32,1000,"sorted + random tail",Prefix Pivot Sort,2.972
+Go,go,int32,1000,"sorted + random tail",Prefix Pivot Sort + radix,2.888
+Go,go,int32,1000,"sorted + random tail",slices.Sort (pdqsort),24.904
+Go,go,int32,1000,"sorted + random tail",slices.SortStableFunc,12.734
+Go,go,int32,1000,"sorted, big first",Prefix Pivot Sort,0.798
+Go,go,int32,1000,"sorted, big first",Prefix Pivot Sort + radix,0.787
+Go,go,int32,1000,"sorted, big first",slices.Sort (pdqsort),1.866
+Go,go,int32,1000,"sorted, big first",slices.SortStableFunc,5.014
+Go,go,int32,1000,"3 runs (up/down/up)",Prefix Pivot Sort,1.991
+Go,go,int32,1000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,1.995
+Go,go,int32,1000,"3 runs (up/down/up)",slices.Sort (pdqsort),7.269
+Go,go,int32,1000,"3 runs (up/down/up)",slices.SortStableFunc,21.020
+Go,go,int32,1000,"random head + sorted",Prefix Pivot Sort,4.794
+Go,go,int32,1000,"random head + sorted",Prefix Pivot Sort + radix,4.657
+Go,go,int32,1000,"random head + sorted",slices.Sort (pdqsort),20.233
+Go,go,int32,1000,"random head + sorted",slices.SortStableFunc,19.103
+Go,go,int32,1000,"reversed, equal keys",Prefix Pivot Sort,0.671
+Go,go,int32,1000,"reversed, equal keys",Prefix Pivot Sort + radix,0.670
+Go,go,int32,1000,"reversed, equal keys",slices.Sort (pdqsort),3.283
+Go,go,int32,1000,"reversed, equal keys",slices.SortStableFunc,31.449
+Go,go,int32,100000,"random",Prefix Pivot Sort,28.337
+Go,go,int32,100000,"random",Prefix Pivot Sort + radix,8.334
+Go,go,int32,100000,"random",slices.Sort (pdqsort),60.506
+Go,go,int32,100000,"random",slices.SortStableFunc,218.637
+Go,go,int32,100000,"sorted",Prefix Pivot Sort,1.298
+Go,go,int32,100000,"sorted",Prefix Pivot Sort + radix,1.180
+Go,go,int32,100000,"sorted",slices.Sort (pdqsort),1.041
+Go,go,int32,100000,"sorted",slices.SortStableFunc,3.431
+Go,go,int32,100000,"reversed",Prefix Pivot Sort,2.122
+Go,go,int32,100000,"reversed",Prefix Pivot Sort + radix,1.896
+Go,go,int32,100000,"reversed",slices.Sort (pdqsort),1.140
+Go,go,int32,100000,"reversed",slices.SortStableFunc,29.429
+Go,go,int32,100000,"nearly sorted (1%)",Prefix Pivot Sort,8.953
+Go,go,int32,100000,"nearly sorted (1%)",Prefix Pivot Sort + radix,8.899
+Go,go,int32,100000,"nearly sorted (1%)",slices.Sort (pdqsort),12.285
+Go,go,int32,100000,"nearly sorted (1%)",slices.SortStableFunc,30.222
+Go,go,int32,100000,"few distinct (4)",Prefix Pivot Sort,3.881
+Go,go,int32,100000,"few distinct (4)",Prefix Pivot Sort + radix,3.940
+Go,go,int32,100000,"few distinct (4)",slices.Sort (pdqsort),7.713
+Go,go,int32,100000,"few distinct (4)",slices.SortStableFunc,54.352
+Go,go,int32,100000,"up-then-down",Prefix Pivot Sort,2.835
+Go,go,int32,100000,"up-then-down",Prefix Pivot Sort + radix,2.856
+Go,go,int32,100000,"up-then-down",slices.Sort (pdqsort),18.284
+Go,go,int32,100000,"up-then-down",slices.SortStableFunc,27.406
+Go,go,int32,100000,"sorted + random tail",Prefix Pivot Sort,5.105
+Go,go,int32,100000,"sorted + random tail",Prefix Pivot Sort + radix,4.822
+Go,go,int32,100000,"sorted + random tail",slices.Sort (pdqsort),35.332
+Go,go,int32,100000,"sorted + random tail",slices.SortStableFunc,19.549
+Go,go,int32,100000,"sorted, big first",Prefix Pivot Sort,1.050
+Go,go,int32,100000,"sorted, big first",Prefix Pivot Sort + radix,1.045
+Go,go,int32,100000,"sorted, big first",slices.Sort (pdqsort),1.886
+Go,go,int32,100000,"sorted, big first",slices.SortStableFunc,4.596
+Go,go,int32,100000,"3 runs (up/down/up)",Prefix Pivot Sort,2.643
+Go,go,int32,100000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,3.166
+Go,go,int32,100000,"3 runs (up/down/up)",slices.Sort (pdqsort),14.966
+Go,go,int32,100000,"3 runs (up/down/up)",slices.SortStableFunc,20.983
+Go,go,int32,100000,"random head + sorted",Prefix Pivot Sort,6.935
+Go,go,int32,100000,"random head + sorted",Prefix Pivot Sort + radix,7.169
+Go,go,int32,100000,"random head + sorted",slices.Sort (pdqsort),31.850
+Go,go,int32,100000,"random head + sorted",slices.SortStableFunc,30.105
+Go,go,int32,100000,"reversed, equal keys",Prefix Pivot Sort,1.687
+Go,go,int32,100000,"reversed, equal keys",Prefix Pivot Sort + radix,1.427
+Go,go,int32,100000,"reversed, equal keys",slices.Sort (pdqsort),2.967
+Go,go,int32,100000,"reversed, equal keys",slices.SortStableFunc,41.770
+Go,go,int32,1000000,"random",Prefix Pivot Sort,32.081
+Go,go,int32,1000000,"random",Prefix Pivot Sort + radix,13.609
+Go,go,int32,1000000,"random",slices.Sort (pdqsort),71.246
+Go,go,int32,1000000,"random",slices.SortStableFunc,292.212
+Go,go,int32,1000000,"sorted",Prefix Pivot Sort,0.944
+Go,go,int32,1000000,"sorted",Prefix Pivot Sort + radix,1.025
+Go,go,int32,1000000,"sorted",slices.Sort (pdqsort),0.871
+Go,go,int32,1000000,"sorted",slices.SortStableFunc,5.372
+Go,go,int32,1000000,"reversed",Prefix Pivot Sort,1.617
+Go,go,int32,1000000,"reversed",Prefix Pivot Sort + radix,1.223
+Go,go,int32,1000000,"reversed",slices.Sort (pdqsort),1.075
+Go,go,int32,1000000,"reversed",slices.SortStableFunc,31.581
+Go,go,int32,1000000,"nearly sorted (1%)",Prefix Pivot Sort,10.429
+Go,go,int32,1000000,"nearly sorted (1%)",Prefix Pivot Sort + radix,10.295
+Go,go,int32,1000000,"nearly sorted (1%)",slices.Sort (pdqsort),14.146
+Go,go,int32,1000000,"nearly sorted (1%)",slices.SortStableFunc,39.936
+Go,go,int32,1000000,"few distinct (4)",Prefix Pivot Sort,3.770
+Go,go,int32,1000000,"few distinct (4)",Prefix Pivot Sort + radix,3.428
+Go,go,int32,1000000,"few distinct (4)",slices.Sort (pdqsort),8.201
+Go,go,int32,1000000,"few distinct (4)",slices.SortStableFunc,57.735
+Go,go,int32,1000000,"up-then-down",Prefix Pivot Sort,3.779
+Go,go,int32,1000000,"up-then-down",Prefix Pivot Sort + radix,2.607
+Go,go,int32,1000000,"up-then-down",slices.Sort (pdqsort),21.383
+Go,go,int32,1000000,"up-then-down",slices.SortStableFunc,32.064
+Go,go,int32,1000000,"sorted + random tail",Prefix Pivot Sort,5.294
+Go,go,int32,1000000,"sorted + random tail",Prefix Pivot Sort + radix,4.184
+Go,go,int32,1000000,"sorted + random tail",slices.Sort (pdqsort),45.554
+Go,go,int32,1000000,"sorted + random tail",slices.SortStableFunc,27.418
+Go,go,int32,1000000,"sorted, big first",Prefix Pivot Sort,1.040
+Go,go,int32,1000000,"sorted, big first",Prefix Pivot Sort + radix,1.036
+Go,go,int32,1000000,"sorted, big first",slices.Sort (pdqsort),2.163
+Go,go,int32,1000000,"sorted, big first",slices.SortStableFunc,5.728
+Go,go,int32,1000000,"3 runs (up/down/up)",Prefix Pivot Sort,2.977
+Go,go,int32,1000000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,3.708
+Go,go,int32,1000000,"3 runs (up/down/up)",slices.Sort (pdqsort),16.565
+Go,go,int32,1000000,"3 runs (up/down/up)",slices.SortStableFunc,22.946
+Go,go,int32,1000000,"random head + sorted",Prefix Pivot Sort,6.788
+Go,go,int32,1000000,"random head + sorted",Prefix Pivot Sort + radix,6.481
+Go,go,int32,1000000,"random head + sorted",slices.Sort (pdqsort),38.244
+Go,go,int32,1000000,"random head + sorted",slices.SortStableFunc,37.411
+Go,go,int32,1000000,"reversed, equal keys",Prefix Pivot Sort,1.519
+Go,go,int32,1000000,"reversed, equal keys",Prefix Pivot Sort + radix,0.968
+Go,go,int32,1000000,"reversed, equal keys",slices.Sort (pdqsort),2.965
+Go,go,int32,1000000,"reversed, equal keys",slices.SortStableFunc,48.309
+Go,go,double,1000,"random",Prefix Pivot Sort,26.574
+Go,go,double,1000,"random",slices.Sort (pdqsort),46.750
+Go,go,double,1000,"random",slices.SortStableFunc,116.292
+Go,go,double,1000,"sorted",Prefix Pivot Sort,1.081
+Go,go,double,1000,"sorted",slices.Sort (pdqsort),1.085
+Go,go,double,1000,"sorted",slices.SortStableFunc,4.181
+Go,go,double,1000,"reversed",Prefix Pivot Sort,1.220
+Go,go,double,1000,"reversed",slices.Sort (pdqsort),1.347
+Go,go,double,1000,"reversed",slices.SortStableFunc,35.245
+Go,go,double,1000,"nearly sorted (1%)",Prefix Pivot Sort,7.170
+Go,go,double,1000,"nearly sorted (1%)",slices.Sort (pdqsort),12.736
+Go,go,double,1000,"nearly sorted (1%)",slices.SortStableFunc,14.257
+Go,go,double,1000,"few distinct (4)",Prefix Pivot Sort,4.908
+Go,go,double,1000,"few distinct (4)",slices.Sort (pdqsort),10.301
+Go,go,double,1000,"few distinct (4)",slices.SortStableFunc,58.919
+Go,go,double,1000,"up-then-down",Prefix Pivot Sort,3.576
+Go,go,double,1000,"up-then-down",slices.Sort (pdqsort),13.155
+Go,go,double,1000,"up-then-down",slices.SortStableFunc,34.218
+Go,go,double,1000,"sorted + random tail",Prefix Pivot Sort,4.126
+Go,go,double,1000,"sorted + random tail",slices.Sort (pdqsort),37.690
+Go,go,double,1000,"sorted + random tail",slices.SortStableFunc,14.506
+Go,go,double,1000,"sorted, big first",Prefix Pivot Sort,1.561
+Go,go,double,1000,"sorted, big first",slices.Sort (pdqsort),3.227
+Go,go,double,1000,"sorted, big first",slices.SortStableFunc,7.017
+Go,go,double,1000,"3 runs (up/down/up)",Prefix Pivot Sort,3.584
+Go,go,double,1000,"3 runs (up/down/up)",slices.Sort (pdqsort),13.230
+Go,go,double,1000,"3 runs (up/down/up)",slices.SortStableFunc,25.221
+Go,go,double,1000,"random head + sorted",Prefix Pivot Sort,6.666
+Go,go,double,1000,"random head + sorted",slices.Sort (pdqsort),27.778
+Go,go,double,1000,"random head + sorted",slices.SortStableFunc,21.602
+Go,go,double,1000,"reversed, equal keys",Prefix Pivot Sort,1.245
+Go,go,double,1000,"reversed, equal keys",slices.Sort (pdqsort),5.358
+Go,go,double,1000,"reversed, equal keys",slices.SortStableFunc,40.239
+Go,go,double,100000,"random",Prefix Pivot Sort,39.147
+Go,go,double,100000,"random",slices.Sort (pdqsort),78.648
+Go,go,double,100000,"random",slices.SortStableFunc,248.310
+Go,go,double,100000,"sorted",Prefix Pivot Sort,2.154
+Go,go,double,100000,"sorted",slices.Sort (pdqsort),2.527
+Go,go,double,100000,"sorted",slices.SortStableFunc,7.180
+Go,go,double,100000,"reversed",Prefix Pivot Sort,3.524
+Go,go,double,100000,"reversed",slices.Sort (pdqsort),2.050
+Go,go,double,100000,"reversed",slices.SortStableFunc,36.920
+Go,go,double,100000,"nearly sorted (1%)",Prefix Pivot Sort,15.533
+Go,go,double,100000,"nearly sorted (1%)",slices.Sort (pdqsort),21.653
+Go,go,double,100000,"nearly sorted (1%)",slices.SortStableFunc,33.568
+Go,go,double,100000,"few distinct (4)",Prefix Pivot Sort,6.006
+Go,go,double,100000,"few distinct (4)",slices.Sort (pdqsort),10.543
+Go,go,double,100000,"few distinct (4)",slices.SortStableFunc,60.653
+Go,go,double,100000,"up-then-down",Prefix Pivot Sort,4.909
+Go,go,double,100000,"up-then-down",slices.Sort (pdqsort),28.794
+Go,go,double,100000,"up-then-down",slices.SortStableFunc,33.550
+Go,go,double,100000,"sorted + random tail",Prefix Pivot Sort,8.473
+Go,go,double,100000,"sorted + random tail",slices.Sort (pdqsort),55.817
+Go,go,double,100000,"sorted + random tail",slices.SortStableFunc,24.787
+Go,go,double,100000,"sorted, big first",Prefix Pivot Sort,2.366
+Go,go,double,100000,"sorted, big first",slices.Sort (pdqsort),3.519
+Go,go,double,100000,"sorted, big first",slices.SortStableFunc,6.512
+Go,go,double,100000,"3 runs (up/down/up)",Prefix Pivot Sort,4.630
+Go,go,double,100000,"3 runs (up/down/up)",slices.Sort (pdqsort),23.915
+Go,go,double,100000,"3 runs (up/down/up)",slices.SortStableFunc,25.143
+Go,go,double,100000,"random head + sorted",Prefix Pivot Sort,10.875
+Go,go,double,100000,"random head + sorted",slices.Sort (pdqsort),47.074
+Go,go,double,100000,"random head + sorted",slices.SortStableFunc,36.404
+Go,go,double,100000,"reversed, equal keys",Prefix Pivot Sort,3.713
+Go,go,double,100000,"reversed, equal keys",slices.Sort (pdqsort),6.307
+Go,go,double,100000,"reversed, equal keys",slices.SortStableFunc,57.704
+Go,go,double,1000000,"random",Prefix Pivot Sort,46.311
+Go,go,double,1000000,"random",slices.Sort (pdqsort),92.553
+Go,go,double,1000000,"random",slices.SortStableFunc,317.067
+Go,go,double,1000000,"sorted",Prefix Pivot Sort,2.224
+Go,go,double,1000000,"sorted",slices.Sort (pdqsort),2.239
+Go,go,double,1000000,"sorted",slices.SortStableFunc,6.653
+Go,go,double,1000000,"reversed",Prefix Pivot Sort,3.240
+Go,go,double,1000000,"reversed",slices.Sort (pdqsort),2.250
+Go,go,double,1000000,"reversed",slices.SortStableFunc,41.094
+Go,go,double,1000000,"nearly sorted (1%)",Prefix Pivot Sort,21.078
+Go,go,double,1000000,"nearly sorted (1%)",slices.Sort (pdqsort),27.816
+Go,go,double,1000000,"nearly sorted (1%)",slices.SortStableFunc,49.623
+Go,go,double,1000000,"few distinct (4)",Prefix Pivot Sort,5.352
+Go,go,double,1000000,"few distinct (4)",slices.Sort (pdqsort),10.693
+Go,go,double,1000000,"few distinct (4)",slices.SortStableFunc,64.481
+Go,go,double,1000000,"up-then-down",Prefix Pivot Sort,5.382
+Go,go,double,1000000,"up-then-down",slices.Sort (pdqsort),33.145
+Go,go,double,1000000,"up-then-down",slices.SortStableFunc,37.930
+Go,go,double,1000000,"sorted + random tail",Prefix Pivot Sort,7.563
+Go,go,double,1000000,"sorted + random tail",slices.Sort (pdqsort),62.143
+Go,go,double,1000000,"sorted + random tail",slices.SortStableFunc,31.655
+Go,go,double,1000000,"sorted, big first",Prefix Pivot Sort,2.032
+Go,go,double,1000000,"sorted, big first",slices.Sort (pdqsort),3.626
+Go,go,double,1000000,"sorted, big first",slices.SortStableFunc,7.082
+Go,go,double,1000000,"3 runs (up/down/up)",Prefix Pivot Sort,5.889
+Go,go,double,1000000,"3 runs (up/down/up)",slices.Sort (pdqsort),27.881
+Go,go,double,1000000,"3 runs (up/down/up)",slices.SortStableFunc,34.671
+Go,go,double,1000000,"random head + sorted",Prefix Pivot Sort,9.908
+Go,go,double,1000000,"random head + sorted",slices.Sort (pdqsort),55.231
+Go,go,double,1000000,"random head + sorted",slices.SortStableFunc,43.087
+Go,go,double,1000000,"reversed, equal keys",Prefix Pivot Sort,3.201
+Go,go,double,1000000,"reversed, equal keys",slices.Sort (pdqsort),6.940
+Go,go,double,1000000,"reversed, equal keys",slices.SortStableFunc,69.938
+Go,go,struct (32 bytes),1000,"random",Prefix Pivot Sort,57.279
+Go,go,struct (32 bytes),1000,"random",slices.Sort (pdqsort),92.023
+Go,go,struct (32 bytes),1000,"random",slices.SortStableFunc,150.716
+Go,go,struct (32 bytes),1000,"sorted",Prefix Pivot Sort,3.521
+Go,go,struct (32 bytes),1000,"sorted",slices.Sort (pdqsort),5.772
+Go,go,struct (32 bytes),1000,"sorted",slices.SortStableFunc,6.393
+Go,go,struct (32 bytes),1000,"reversed",Prefix Pivot Sort,3.597
+Go,go,struct (32 bytes),1000,"reversed",slices.Sort (pdqsort),4.476
+Go,go,struct (32 bytes),1000,"reversed",slices.SortStableFunc,53.044
+Go,go,struct (32 bytes),1000,"nearly sorted (1%)",Prefix Pivot Sort,18.487
+Go,go,struct (32 bytes),1000,"nearly sorted (1%)",slices.Sort (pdqsort),33.002
+Go,go,struct (32 bytes),1000,"nearly sorted (1%)",slices.SortStableFunc,19.305
+Go,go,struct (32 bytes),1000,"few distinct (4)",Prefix Pivot Sort,15.313
+Go,go,struct (32 bytes),1000,"few distinct (4)",slices.Sort (pdqsort),29.325
+Go,go,struct (32 bytes),1000,"few distinct (4)",slices.SortStableFunc,77.086
+Go,go,struct (32 bytes),1000,"up-then-down",Prefix Pivot Sort,14.538
+Go,go,struct (32 bytes),1000,"up-then-down",slices.Sort (pdqsort),38.087
+Go,go,struct (32 bytes),1000,"up-then-down",slices.SortStableFunc,41.683
+Go,go,struct (32 bytes),1000,"sorted + random tail",Prefix Pivot Sort,8.860
+Go,go,struct (32 bytes),1000,"sorted + random tail",slices.Sort (pdqsort),98.239
+Go,go,struct (32 bytes),1000,"sorted + random tail",slices.SortStableFunc,17.658
+Go,go,struct (32 bytes),1000,"sorted, big first",Prefix Pivot Sort,6.091
+Go,go,struct (32 bytes),1000,"sorted, big first",slices.Sort (pdqsort),11.224
+Go,go,struct (32 bytes),1000,"sorted, big first",slices.SortStableFunc,11.059
+Go,go,struct (32 bytes),1000,"3 runs (up/down/up)",Prefix Pivot Sort,11.741
+Go,go,struct (32 bytes),1000,"3 runs (up/down/up)",slices.Sort (pdqsort),32.778
+Go,go,struct (32 bytes),1000,"3 runs (up/down/up)",slices.SortStableFunc,31.044
+Go,go,struct (32 bytes),1000,"random head + sorted",Prefix Pivot Sort,14.198
+Go,go,struct (32 bytes),1000,"random head + sorted",slices.Sort (pdqsort),59.443
+Go,go,struct (32 bytes),1000,"random head + sorted",slices.SortStableFunc,26.212
+Go,go,struct (32 bytes),1000,"reversed, equal keys",Prefix Pivot Sort,3.699
+Go,go,struct (32 bytes),1000,"reversed, equal keys",slices.Sort (pdqsort),15.157
+Go,go,struct (32 bytes),1000,"reversed, equal keys",slices.SortStableFunc,63.341
+Go,go,struct (32 bytes),100000,"random",Prefix Pivot Sort,87.694
+Go,go,struct (32 bytes),100000,"random",slices.Sort (pdqsort),152.216
+Go,go,struct (32 bytes),100000,"random",slices.SortStableFunc,313.846
+Go,go,struct (32 bytes),100000,"sorted",Prefix Pivot Sort,8.399
+Go,go,struct (32 bytes),100000,"sorted",slices.Sort (pdqsort),8.677
+Go,go,struct (32 bytes),100000,"sorted",slices.SortStableFunc,14.915
+Go,go,struct (32 bytes),100000,"reversed",Prefix Pivot Sort,12.203
+Go,go,struct (32 bytes),100000,"reversed",slices.Sort (pdqsort),9.292
+Go,go,struct (32 bytes),100000,"reversed",slices.SortStableFunc,79.772
+Go,go,struct (32 bytes),100000,"nearly sorted (1%)",Prefix Pivot Sort,45.695
+Go,go,struct (32 bytes),100000,"nearly sorted (1%)",slices.Sort (pdqsort),57.656
+Go,go,struct (32 bytes),100000,"nearly sorted (1%)",slices.SortStableFunc,67.022
+Go,go,struct (32 bytes),100000,"few distinct (4)",Prefix Pivot Sort,18.810
+Go,go,struct (32 bytes),100000,"few distinct (4)",slices.Sort (pdqsort),29.124
+Go,go,struct (32 bytes),100000,"few distinct (4)",slices.SortStableFunc,94.563
+Go,go,struct (32 bytes),100000,"up-then-down",Prefix Pivot Sort,19.144
+Go,go,struct (32 bytes),100000,"up-then-down",slices.Sort (pdqsort),76.263
+Go,go,struct (32 bytes),100000,"up-then-down",slices.SortStableFunc,56.034
+Go,go,struct (32 bytes),100000,"sorted + random tail",Prefix Pivot Sort,16.014
+Go,go,struct (32 bytes),100000,"sorted + random tail",slices.Sort (pdqsort),134.842
+Go,go,struct (32 bytes),100000,"sorted + random tail",slices.SortStableFunc,37.838
+Go,go,struct (32 bytes),100000,"sorted, big first",Prefix Pivot Sort,9.846
+Go,go,struct (32 bytes),100000,"sorted, big first",slices.Sort (pdqsort),21.441
+Go,go,struct (32 bytes),100000,"sorted, big first",slices.SortStableFunc,22.016
+Go,go,struct (32 bytes),100000,"3 runs (up/down/up)",Prefix Pivot Sort,16.262
+Go,go,struct (32 bytes),100000,"3 runs (up/down/up)",slices.Sort (pdqsort),66.108
+Go,go,struct (32 bytes),100000,"3 runs (up/down/up)",slices.SortStableFunc,43.629
+Go,go,struct (32 bytes),100000,"random head + sorted",Prefix Pivot Sort,22.452
+Go,go,struct (32 bytes),100000,"random head + sorted",slices.Sort (pdqsort),103.501
+Go,go,struct (32 bytes),100000,"random head + sorted",slices.SortStableFunc,55.406
+Go,go,struct (32 bytes),100000,"reversed, equal keys",Prefix Pivot Sort,8.578
+Go,go,struct (32 bytes),100000,"reversed, equal keys",slices.Sort (pdqsort),20.600
+Go,go,struct (32 bytes),100000,"reversed, equal keys",slices.SortStableFunc,107.089
+Go,go,struct (32 bytes),1000000,"random",Prefix Pivot Sort,107.632
+Go,go,struct (32 bytes),1000000,"random",slices.Sort (pdqsort),178.386
+Go,go,struct (32 bytes),1000000,"random",slices.SortStableFunc,485.365
+Go,go,struct (32 bytes),1000000,"sorted",Prefix Pivot Sort,6.282
+Go,go,struct (32 bytes),1000000,"sorted",slices.Sort (pdqsort),6.507
+Go,go,struct (32 bytes),1000000,"sorted",slices.SortStableFunc,16.152
+Go,go,struct (32 bytes),1000000,"reversed",Prefix Pivot Sort,8.285
+Go,go,struct (32 bytes),1000000,"reversed",slices.Sort (pdqsort),8.519
+Go,go,struct (32 bytes),1000000,"reversed",slices.SortStableFunc,78.114
+Go,go,struct (32 bytes),1000000,"nearly sorted (1%)",Prefix Pivot Sort,53.673
+Go,go,struct (32 bytes),1000000,"nearly sorted (1%)",slices.Sort (pdqsort),74.372
+Go,go,struct (32 bytes),1000000,"nearly sorted (1%)",slices.SortStableFunc,148.202
+Go,go,struct (32 bytes),1000000,"few distinct (4)",Prefix Pivot Sort,21.694
+Go,go,struct (32 bytes),1000000,"few distinct (4)",slices.Sort (pdqsort),28.851
+Go,go,struct (32 bytes),1000000,"few distinct (4)",slices.SortStableFunc,140.315
+Go,go,struct (32 bytes),1000000,"up-then-down",Prefix Pivot Sort,23.493
+Go,go,struct (32 bytes),1000000,"up-then-down",slices.Sort (pdqsort),99.283
+Go,go,struct (32 bytes),1000000,"up-then-down",slices.SortStableFunc,74.040
+Go,go,struct (32 bytes),1000000,"sorted + random tail",Prefix Pivot Sort,19.536
+Go,go,struct (32 bytes),1000000,"sorted + random tail",slices.Sort (pdqsort),169.974
+Go,go,struct (32 bytes),1000000,"sorted + random tail",slices.SortStableFunc,72.078
+Go,go,struct (32 bytes),1000000,"sorted, big first",Prefix Pivot Sort,9.192
+Go,go,struct (32 bytes),1000000,"sorted, big first",slices.Sort (pdqsort),20.658
+Go,go,struct (32 bytes),1000000,"sorted, big first",slices.SortStableFunc,23.586
+Go,go,struct (32 bytes),1000000,"3 runs (up/down/up)",Prefix Pivot Sort,20.337
+Go,go,struct (32 bytes),1000000,"3 runs (up/down/up)",slices.Sort (pdqsort),77.698
+Go,go,struct (32 bytes),1000000,"3 runs (up/down/up)",slices.SortStableFunc,56.514
+Go,go,struct (32 bytes),1000000,"random head + sorted",Prefix Pivot Sort,24.887
+Go,go,struct (32 bytes),1000000,"random head + sorted",slices.Sort (pdqsort),146.610
+Go,go,struct (32 bytes),1000000,"random head + sorted",slices.SortStableFunc,74.468
+Go,go,struct (32 bytes),1000000,"reversed, equal keys",Prefix Pivot Sort,8.482
+Go,go,struct (32 bytes),1000000,"reversed, equal keys",slices.Sort (pdqsort),30.195
+Go,go,struct (32 bytes),1000000,"reversed, equal keys",slices.SortStableFunc,155.351
+Go,go,string,1000,"random",Prefix Pivot Sort,69.399
+Go,go,string,1000,"random",slices.Sort (pdqsort),91.139
+Go,go,string,1000,"random",slices.SortStableFunc,164.783
+Go,go,string,1000,"sorted",Prefix Pivot Sort,3.072
+Go,go,string,1000,"sorted",slices.Sort (pdqsort),3.424
+Go,go,string,1000,"sorted",slices.SortStableFunc,5.846
+Go,go,string,1000,"reversed",Prefix Pivot Sort,3.584
+Go,go,string,1000,"reversed",slices.Sort (pdqsort),4.387
+Go,go,string,1000,"reversed",slices.SortStableFunc,54.647
+Go,go,string,1000,"nearly sorted (1%)",Prefix Pivot Sort,19.249
+Go,go,string,1000,"nearly sorted (1%)",slices.Sort (pdqsort),28.793
+Go,go,string,1000,"nearly sorted (1%)",slices.SortStableFunc,18.726
+Go,go,string,1000,"few distinct (4)",Prefix Pivot Sort,22.799
+Go,go,string,1000,"few distinct (4)",slices.Sort (pdqsort),23.361
+Go,go,string,1000,"few distinct (4)",slices.SortStableFunc,73.263
+Go,go,string,1000,"up-then-down",Prefix Pivot Sort,9.422
+Go,go,string,1000,"up-then-down",slices.Sort (pdqsort),36.857
+Go,go,string,1000,"up-then-down",slices.SortStableFunc,46.273
+Go,go,string,1000,"sorted + random tail",Prefix Pivot Sort,10.042
+Go,go,string,1000,"sorted + random tail",slices.Sort (pdqsort),75.659
+Go,go,string,1000,"sorted + random tail",slices.SortStableFunc,19.172
+Go,go,string,1000,"sorted, big first",Prefix Pivot Sort,3.736
+Go,go,string,1000,"sorted, big first",slices.Sort (pdqsort),6.598
+Go,go,string,1000,"sorted, big first",slices.SortStableFunc,8.046
+Go,go,string,1000,"3 runs (up/down/up)",Prefix Pivot Sort,11.331
+Go,go,string,1000,"3 runs (up/down/up)",slices.Sort (pdqsort),30.836
+Go,go,string,1000,"3 runs (up/down/up)",slices.SortStableFunc,34.678
+Go,go,string,1000,"random head + sorted",Prefix Pivot Sort,16.008
+Go,go,string,1000,"random head + sorted",slices.Sort (pdqsort),57.158
+Go,go,string,1000,"random head + sorted",slices.SortStableFunc,27.463
+Go,go,string,1000,"reversed, equal keys",Prefix Pivot Sort,3.848
+Go,go,string,1000,"reversed, equal keys",slices.Sort (pdqsort),13.350
+Go,go,string,1000,"reversed, equal keys",slices.SortStableFunc,61.157
+Go,go,string,100000,"random",Prefix Pivot Sort,119.233
+Go,go,string,100000,"random",slices.Sort (pdqsort),160.729
+Go,go,string,100000,"random",slices.SortStableFunc,429.283
+Go,go,string,100000,"sorted",Prefix Pivot Sort,3.624
+Go,go,string,100000,"sorted",slices.Sort (pdqsort),3.589
+Go,go,string,100000,"sorted",slices.SortStableFunc,8.519
+Go,go,string,100000,"reversed",Prefix Pivot Sort,7.234
+Go,go,string,100000,"reversed",slices.Sort (pdqsort),5.249
+Go,go,string,100000,"reversed",slices.SortStableFunc,73.775
+Go,go,string,100000,"nearly sorted (1%)",Prefix Pivot Sort,42.088
+Go,go,string,100000,"nearly sorted (1%)",slices.Sort (pdqsort),51.420
+Go,go,string,100000,"nearly sorted (1%)",slices.SortStableFunc,53.448
+Go,go,string,100000,"few distinct (4)",Prefix Pivot Sort,31.563
+Go,go,string,100000,"few distinct (4)",slices.Sort (pdqsort),26.209
+Go,go,string,100000,"few distinct (4)",slices.SortStableFunc,117.206
+Go,go,string,100000,"up-then-down",Prefix Pivot Sort,12.582
+Go,go,string,100000,"up-then-down",slices.Sort (pdqsort),74.269
+Go,go,string,100000,"up-then-down",slices.SortStableFunc,69.390
+Go,go,string,100000,"sorted + random tail",Prefix Pivot Sort,14.823
+Go,go,string,100000,"sorted + random tail",slices.Sort (pdqsort),113.142
+Go,go,string,100000,"sorted + random tail",slices.SortStableFunc,39.122
+Go,go,string,100000,"sorted, big first",Prefix Pivot Sort,4.256
+Go,go,string,100000,"sorted, big first",slices.Sort (pdqsort),7.762
+Go,go,string,100000,"sorted, big first",slices.SortStableFunc,11.349
+Go,go,string,100000,"3 runs (up/down/up)",Prefix Pivot Sort,9.267
+Go,go,string,100000,"3 runs (up/down/up)",slices.Sort (pdqsort),54.684
+Go,go,string,100000,"3 runs (up/down/up)",slices.SortStableFunc,42.889
+Go,go,string,100000,"random head + sorted",Prefix Pivot Sort,20.901
+Go,go,string,100000,"random head + sorted",slices.Sort (pdqsort),96.387
+Go,go,string,100000,"random head + sorted",slices.SortStableFunc,54.078
+Go,go,string,100000,"reversed, equal keys",Prefix Pivot Sort,6.628
+Go,go,string,100000,"reversed, equal keys",slices.Sort (pdqsort),13.736
+Go,go,string,100000,"reversed, equal keys",slices.SortStableFunc,81.999

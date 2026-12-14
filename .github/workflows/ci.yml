@@ -1,0 +1,140 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpp:
+    name: C++ (${{ matrix.os }}, ${{ matrix.cxx }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, cxx: g++ }
+          - { os: ubuntu-latest, cxx: clang++ }
+          - { os: macos-latest, cxx: clang++ }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        working-directory: cpp
+        run: |
+          ${{ matrix.cxx }} -O2 -std=c++17 -Wall -Wextra test.cpp -o test
+          ./test 1 100000
+      - name: Test with C++20
+        working-directory: cpp
+        run: |
+          ${{ matrix.cxx }} -O2 -std=c++20 test.cpp -o test20
+          ./test20 2 30000
+      - name: Test with AddressSanitizer and UBSan
+        if: runner.os == 'Linux'
+        working-directory: cpp
+        run: |
+          ${{ matrix.cxx }} -O1 -g -std=c++17 -fsanitize=address,undefined -fno-sanitize-recover=all test.cpp -o test_san
+          ./test_san 3 20000
+      - name: Build benchmark and tools
+        if: runner.os == 'Linux'
+        run: |
+          ${{ matrix.cxx }} -O2 -std=c++17 benchmark/cpp/bench.cpp -o /tmp/bench
+          for f in tools/*.cpp; do ${{ matrix.cxx }} -O2 -std=c++17 "$f" -o "/tmp/$(basename "$f" .cpp)"; done
+
+  cpp-msvc:
+    name: C++ (windows-latest, MSVC)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v1
+      - name: Test
+        working-directory: cpp
+        shell: cmd
+        run: |
+          cl /nologo /O2 /std:c++17 /EHsc /W3 test.cpp /Fe:test.exe
+          test.exe 1 100000
+
+  rust:
+    name: Rust (${{ matrix.toolchain }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        toolchain: [stable, "1.88"]
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: ${{ matrix.toolchain }}
+          components: clippy
+      - run: cargo test --release
+      - run: cargo run --release --example stress -- 1 100000
+      - run: cargo build --release --examples
+      - name: Clippy
+        if: matrix.toolchain == 'stable'
+        run: cargo clippy --lib -- -D warnings
+      - name: Package check
+        if: matrix.toolchain == 'stable'
+        run: cargo package --allow-dirty --no-verify
+
+  miri:
+    name: Rust (Miri)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@nightly
+        with:
+          components: miri
+      - run: cargo miri test --test miri
+
+  go:
+    name: Go (${{ matrix.go }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        go: ["1.21", stable]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: ${{ matrix.go }}
+          cache: false
+      - name: Generated code is up to date
+        if: matrix.go == 'stable'
+        working-directory: go
+        run: |
+          sh gen.sh
+          git diff --exit-code
+      - name: Vet and test
+        working-directory: go
+        run: |
+          go vet ./...
+          go test -count=1 -run . -tests=100000 .
+      - name: Build benchmark
+        working-directory: benchmark/go
+        run: go build -o /tmp/bench_go .
+
+  pascal:
+    name: Pascal (Free Pascal)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Free Pascal
+        run: sudo apt-get update && sudo apt-get install -y fp-compiler
+      - name: Test with range and overflow checks
+        working-directory: pascal
+        run: |
+          fpc -O3 -Cr -Co -B TestPrefixPivotSort.dpr
+          ./TestPrefixPivotSort 50000
+      - name: Build benchmark
+        working-directory: benchmark/pascal
+        run: fpc -O3 -B -Fu../../pascal -FE/tmp BenchPrefixPivotSort.dpr

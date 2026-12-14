@@ -1,0 +1,100 @@
+lang,compiler,type,n,pattern,algo,ns_per_element
+Pascal,fpc,int32,1000,"random",Prefix Pivot Sort,25.029
+Pascal,fpc,int32,1000,"random",Prefix Pivot Sort + radix,25.286
+Pascal,fpc,int32,1000,"random",TArrayHelper.Sort (library),61.331
+Pascal,fpc,int32,1000,"sorted",Prefix Pivot Sort,0.470
+Pascal,fpc,int32,1000,"sorted",Prefix Pivot Sort + radix,0.478
+Pascal,fpc,int32,1000,"sorted",TArrayHelper.Sort (library),16.481
+Pascal,fpc,int32,1000,"reversed",Prefix Pivot Sort,0.984
+Pascal,fpc,int32,1000,"reversed",Prefix Pivot Sort + radix,0.971
+Pascal,fpc,int32,1000,"reversed",TArrayHelper.Sort (library),16.573
+Pascal,fpc,int32,1000,"nearly sorted (1%)",Prefix Pivot Sort,6.282
+Pascal,fpc,int32,1000,"nearly sorted (1%)",Prefix Pivot Sort + radix,6.227
+Pascal,fpc,int32,1000,"nearly sorted (1%)",TArrayHelper.Sort (library),21.662
+Pascal,fpc,int32,1000,"few distinct (4)",Prefix Pivot Sort,4.140
+Pascal,fpc,int32,1000,"few distinct (4)",Prefix Pivot Sort + radix,6.201
+Pascal,fpc,int32,1000,"few distinct (4)",TArrayHelper.Sort (library),39.569
+Pascal,fpc,int32,1000,"up-then-down",Prefix Pivot Sort,2.948
+Pascal,fpc,int32,1000,"up-then-down",Prefix Pivot Sort + radix,2.944
+Pascal,fpc,int32,1000,"up-then-down",TArrayHelper.Sort (library),430.860
+Pascal,fpc,int32,1000,"sorted + random tail",Prefix Pivot Sort,4.042
+Pascal,fpc,int32,1000,"sorted + random tail",Prefix Pivot Sort + radix,3.965
+Pascal,fpc,int32,1000,"sorted + random tail",TArrayHelper.Sort (library),34.750
+Pascal,fpc,int32,1000,"sorted, big first",Prefix Pivot Sort,1.696
+Pascal,fpc,int32,1000,"sorted, big first",Prefix Pivot Sort + radix,1.656
+Pascal,fpc,int32,1000,"sorted, big first",TArrayHelper.Sort (library),21.538
+Pascal,fpc,int32,1000,"3 runs (up/down/up)",Prefix Pivot Sort,3.461
+Pascal,fpc,int32,1000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,3.380
+Pascal,fpc,int32,1000,"3 runs (up/down/up)",TArrayHelper.Sort (library),50.605
+Pascal,fpc,int32,1000,"random head + sorted",Prefix Pivot Sort,5.567
+Pascal,fpc,int32,1000,"random head + sorted",Prefix Pivot Sort + radix,5.855
+Pascal,fpc,int32,1000,"random head + sorted",TArrayHelper.Sort (library),40.421
+Pascal,fpc,int32,1000,"reversed, equal keys",Prefix Pivot Sort,0.971
+Pascal,fpc,int32,1000,"reversed, equal keys",Prefix Pivot Sort + radix,0.970
+Pascal,fpc,int32,1000,"reversed, equal keys",TArrayHelper.Sort (library),21.005
+Pascal,fpc,int32,100000,"random",Prefix Pivot Sort,34.522
+Pascal,fpc,int32,100000,"random",Prefix Pivot Sort + radix,9.176
+Pascal,fpc,int32,100000,"random",TArrayHelper.Sort (library),93.005
+Pascal,fpc,int32,100000,"sorted",Prefix Pivot Sort,1.533
+Pascal,fpc,int32,100000,"sorted",Prefix Pivot Sort + radix,1.357
+Pascal,fpc,int32,100000,"sorted",TArrayHelper.Sort (library),27.803
+Pascal,fpc,int32,100000,"reversed",Prefix Pivot Sort,2.020
+Pascal,fpc,int32,100000,"reversed",Prefix Pivot Sort + radix,2.020
+Pascal,fpc,int32,100000,"reversed",TArrayHelper.Sort (library),27.642
+Pascal,fpc,int32,100000,"nearly sorted (1%)",Prefix Pivot Sort,8.168
+Pascal,fpc,int32,100000,"nearly sorted (1%)",Prefix Pivot Sort + radix,8.090
+Pascal,fpc,int32,100000,"nearly sorted (1%)",TArrayHelper.Sort (library),28.635
+Pascal,fpc,int32,100000,"few distinct (4)",Prefix Pivot Sort,7.093
+Pascal,fpc,int32,100000,"few distinct (4)",Prefix Pivot Sort + radix,7.403
+Pascal,fpc,int32,100000,"few distinct (4)",TArrayHelper.Sort (library),56.383
+Pascal,fpc,int32,100000,"up-then-down",Prefix Pivot Sort,5.601
+Pascal,fpc,int32,100000,"up-then-down",Prefix Pivot Sort + radix,5.705
+Pascal,fpc,int32,100000,"up-then-down",TArrayHelper.Sort (library),
+Pascal,fpc,int32,100000,"sorted + random tail",Prefix Pivot Sort,8.141
+Pascal,fpc,int32,100000,"sorted + random tail",Prefix Pivot Sort + radix,8.155
+Pascal,fpc,int32,100000,"sorted + random tail",TArrayHelper.Sort (library),62.391
+Pascal,fpc,int32,100000,"sorted, big first",Prefix Pivot Sort,2.585
+Pascal,fpc,int32,100000,"sorted, big first",Prefix Pivot Sort + radix,2.665
+Pascal,fpc,int32,100000,"sorted, big first",TArrayHelper.Sort (library),33.576
+Pascal,fpc,int32,100000,"3 runs (up/down/up)",Prefix Pivot Sort,4.023
+Pascal,fpc,int32,100000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,4.241
+Pascal,fpc,int32,100000,"3 runs (up/down/up)",TArrayHelper.Sort (library),2350.538
+Pascal,fpc,int32,100000,"random head + sorted",Prefix Pivot Sort,9.325
+Pascal,fpc,int32,100000,"random head + sorted",Prefix Pivot Sort + radix,8.278
+Pascal,fpc,int32,100000,"random head + sorted",TArrayHelper.Sort (library),60.711
+Pascal,fpc,int32,100000,"reversed, equal keys",Prefix Pivot Sort,2.241
+Pascal,fpc,int32,100000,"reversed, equal keys",Prefix Pivot Sort + radix,2.228
+Pascal,fpc,int32,100000,"reversed, equal keys",TArrayHelper.Sort (library),31.090
+Pascal,fpc,int32,1000000,"random",Prefix Pivot Sort,40.007
+Pascal,fpc,int32,1000000,"random",Prefix Pivot Sort + radix,19.787
+Pascal,fpc,int32,1000000,"random",TArrayHelper.Sort (library),108.748
+Pascal,fpc,int32,1000000,"sorted",Prefix Pivot Sort,1.685
+Pascal,fpc,int32,1000000,"sorted",Prefix Pivot Sort + radix,1.729
+Pascal,fpc,int32,1000000,"sorted",TArrayHelper.Sort (library),31.365
+Pascal,fpc,int32,1000000,"reversed",Prefix Pivot Sort,2.804
+Pascal,fpc,int32,1000000,"reversed",Prefix Pivot Sort + radix,2.905
+Pascal,fpc,int32,1000000,"reversed",TArrayHelper.Sort (library),31.942
+Pascal,fpc,int32,1000000,"nearly sorted (1%)",Prefix Pivot Sort,10.855
+Pascal,fpc,int32,1000000,"nearly sorted (1%)",Prefix Pivot Sort + radix,11.100
+Pascal,fpc,int32,1000000,"nearly sorted (1%)",TArrayHelper.Sort (library),33.473
+Pascal,fpc,int32,1000000,"few distinct (4)",Prefix Pivot Sort,4.605
+Pascal,fpc,int32,1000000,"few distinct (4)",Prefix Pivot Sort + radix,4.708
+Pascal,fpc,int32,1000000,"few distinct (4)",TArrayHelper.Sort (library),56.742
+Pascal,fpc,int32,1000000,"up-then-down",Prefix Pivot Sort,5.850
+Pascal,fpc,int32,1000000,"up-then-down",Prefix Pivot Sort + radix,5.717
+Pascal,fpc,int32,1000000,"up-then-down",TArrayHelper.Sort (library),
+Pascal,fpc,int32,1000000,"sorted + random tail",Prefix Pivot Sort,6.850
+Pascal,fpc,int32,1000000,"sorted + random tail",Prefix Pivot Sort + radix,6.829
+Pascal,fpc,int32,1000000,"sorted + random tail",TArrayHelper.Sort (library),68.804
+Pascal,fpc,int32,1000000,"sorted, big first",Prefix Pivot Sort,3.556
+Pascal,fpc,int32,1000000,"sorted, big first",Prefix Pivot Sort + radix,3.588
+Pascal,fpc,int32,1000000,"sorted, big first",TArrayHelper.Sort (library),38.081
+Pascal,fpc,int32,1000000,"3 runs (up/down/up)",Prefix Pivot Sort,5.633
+Pascal,fpc,int32,1000000,"3 runs (up/down/up)",Prefix Pivot Sort + radix,5.701
+Pascal,fpc,int32,1000000,"3 runs (up/down/up)",TArrayHelper.Sort (library),23677.463
+Pascal,fpc,int32,1000000,"random head + sorted",Prefix Pivot Sort,9.229
+Pascal,fpc,int32,1000000,"random head + sorted",Prefix Pivot Sort + radix,8.875
+Pascal,fpc,int32,1000000,"random head + sorted",TArrayHelper.Sort (library),73.222
+Pascal,fpc,int32,1000000,"reversed, equal keys",Prefix Pivot Sort,3.265
+Pascal,fpc,int32,1000000,"reversed, equal keys",Prefix Pivot Sort + radix,3.284
+Pascal,fpc,int32,1000000,"reversed, equal keys",TArrayHelper.Sort (library),37.293

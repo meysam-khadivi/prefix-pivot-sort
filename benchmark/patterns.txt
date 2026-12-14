@@ -1,0 +1,12 @@
+Same data in every language (splitmix64 generator, seed = 1000 + pattern + 1000003 * copy):
+ 0 random                 r % 2000000000
+ 1 sorted                 i
+ 2 reversed               n - i
+ 3 nearly sorted (1%)     i, then n/100+1 random swaps
+ 4 few distinct (4)       r % 4
+ 5 up-then-down           i < n/2 ? i : n - i
+ 6 sorted + random tail   i, last n/20 = r % n
+ 7 sorted, big first      i + 1, a[0] = n + 5
+ 8 3 runs (up/down/up)    i < n/3 ? i : (i < 2(n/3) ? n - i : i - n/2)
+ 9 random head + sorted   i < n/10 ? r % n : i
+10 reversed, equal keys   (n - i) / 4

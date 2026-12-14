@@ -1,0 +1,364 @@
+lang,compiler,type,n,pattern,algo,ns_per_element
+Rust,rustc,int32,1000,"random",Prefix Pivot Sort,11.262
+Rust,rustc,int32,1000,"random",sort_unstable (ipnsort),7.963
+Rust,rustc,int32,1000,"random",sort (driftsort),11.496
+Rust,rustc,int32,1000,"sorted",Prefix Pivot Sort,0.311
+Rust,rustc,int32,1000,"sorted",sort_unstable (ipnsort),0.274
+Rust,rustc,int32,1000,"sorted",sort (driftsort),0.282
+Rust,rustc,int32,1000,"reversed",Prefix Pivot Sort,0.362
+Rust,rustc,int32,1000,"reversed",sort_unstable (ipnsort),0.307
+Rust,rustc,int32,1000,"reversed",sort (driftsort),0.307
+Rust,rustc,int32,1000,"nearly sorted (1%)",Prefix Pivot Sort,3.357
+Rust,rustc,int32,1000,"nearly sorted (1%)",sort_unstable (ipnsort),6.436
+Rust,rustc,int32,1000,"nearly sorted (1%)",sort (driftsort),11.103
+Rust,rustc,int32,1000,"few distinct (4)",Prefix Pivot Sort,1.951
+Rust,rustc,int32,1000,"few distinct (4)",sort_unstable (ipnsort),1.931
+Rust,rustc,int32,1000,"few distinct (4)",sort (driftsort),1.936
+Rust,rustc,int32,1000,"up-then-down",Prefix Pivot Sort,1.366
+Rust,rustc,int32,1000,"up-then-down",sort_unstable (ipnsort),6.312
+Rust,rustc,int32,1000,"up-then-down",sort (driftsort),3.087
+Rust,rustc,int32,1000,"sorted + random tail",Prefix Pivot Sort,1.996
+Rust,rustc,int32,1000,"sorted + random tail",sort_unstable (ipnsort),7.770
+Rust,rustc,int32,1000,"sorted + random tail",sort (driftsort),3.235
+Rust,rustc,int32,1000,"sorted, big first",Prefix Pivot Sort,0.652
+Rust,rustc,int32,1000,"sorted, big first",sort_unstable (ipnsort),8.040
+Rust,rustc,int32,1000,"sorted, big first",sort (driftsort),3.759
+Rust,rustc,int32,1000,"3 runs (up/down/up)",Prefix Pivot Sort,1.858
+Rust,rustc,int32,1000,"3 runs (up/down/up)",sort_unstable (ipnsort),9.133
+Rust,rustc,int32,1000,"3 runs (up/down/up)",sort (driftsort),4.905
+Rust,rustc,int32,1000,"random head + sorted",Prefix Pivot Sort,3.342
+Rust,rustc,int32,1000,"random head + sorted",sort_unstable (ipnsort),8.586
+Rust,rustc,int32,1000,"random head + sorted",sort (driftsort),4.065
+Rust,rustc,int32,1000,"reversed, equal keys",Prefix Pivot Sort,0.347
+Rust,rustc,int32,1000,"reversed, equal keys",sort_unstable (ipnsort),5.932
+Rust,rustc,int32,1000,"reversed, equal keys",sort (driftsort),6.880
+Rust,rustc,int32,100000,"random",Prefix Pivot Sort,26.796
+Rust,rustc,int32,100000,"random",sort_unstable (ipnsort),18.465
+Rust,rustc,int32,100000,"random",sort (driftsort),24.815
+Rust,rustc,int32,100000,"sorted",Prefix Pivot Sort,0.706
+Rust,rustc,int32,100000,"sorted",sort_unstable (ipnsort),0.676
+Rust,rustc,int32,100000,"sorted",sort (driftsort),0.721
+Rust,rustc,int32,100000,"reversed",Prefix Pivot Sort,0.686
+Rust,rustc,int32,100000,"reversed",sort_unstable (ipnsort),0.724
+Rust,rustc,int32,100000,"reversed",sort (driftsort),0.758
+Rust,rustc,int32,100000,"nearly sorted (1%)",Prefix Pivot Sort,10.105
+Rust,rustc,int32,100000,"nearly sorted (1%)",sort_unstable (ipnsort),18.009
+Rust,rustc,int32,100000,"nearly sorted (1%)",sort (driftsort),19.692
+Rust,rustc,int32,100000,"few distinct (4)",Prefix Pivot Sort,3.340
+Rust,rustc,int32,100000,"few distinct (4)",sort_unstable (ipnsort),2.880
+Rust,rustc,int32,100000,"few distinct (4)",sort (driftsort),3.249
+Rust,rustc,int32,100000,"up-then-down",Prefix Pivot Sort,2.444
+Rust,rustc,int32,100000,"up-then-down",sort_unstable (ipnsort),20.450
+Rust,rustc,int32,100000,"up-then-down",sort (driftsort),4.608
+Rust,rustc,int32,100000,"sorted + random tail",Prefix Pivot Sort,4.625
+Rust,rustc,int32,100000,"sorted + random tail",sort_unstable (ipnsort),19.076
+Rust,rustc,int32,100000,"sorted + random tail",sort (driftsort),5.550
+Rust,rustc,int32,100000,"sorted, big first",Prefix Pivot Sort,1.092
+Rust,rustc,int32,100000,"sorted, big first",sort_unstable (ipnsort),15.044
+Rust,rustc,int32,100000,"sorted, big first",sort (driftsort),4.464
+Rust,rustc,int32,100000,"3 runs (up/down/up)",Prefix Pivot Sort,2.372
+Rust,rustc,int32,100000,"3 runs (up/down/up)",sort_unstable (ipnsort),19.060
+Rust,rustc,int32,100000,"3 runs (up/down/up)",sort (driftsort),5.877
+Rust,rustc,int32,100000,"random head + sorted",Prefix Pivot Sort,6.463
+Rust,rustc,int32,100000,"random head + sorted",sort_unstable (ipnsort),16.976
+Rust,rustc,int32,100000,"random head + sorted",sort (driftsort),6.472
+Rust,rustc,int32,100000,"reversed, equal keys",Prefix Pivot Sort,1.530
+Rust,rustc,int32,100000,"reversed, equal keys",sort_unstable (ipnsort),17.406
+Rust,rustc,int32,100000,"reversed, equal keys",sort (driftsort),18.268
+Rust,rustc,int32,1000000,"random",Prefix Pivot Sort,20.248
+Rust,rustc,int32,1000000,"random",sort_unstable (ipnsort),16.051
+Rust,rustc,int32,1000000,"random",sort (driftsort),19.571
+Rust,rustc,int32,1000000,"sorted",Prefix Pivot Sort,0.372
+Rust,rustc,int32,1000000,"sorted",sort_unstable (ipnsort),0.289
+Rust,rustc,int32,1000000,"sorted",sort (driftsort),0.275
+Rust,rustc,int32,1000000,"reversed",Prefix Pivot Sort,0.470
+Rust,rustc,int32,1000000,"reversed",sort_unstable (ipnsort),0.375
+Rust,rustc,int32,1000000,"reversed",sort (driftsort),0.414
+Rust,rustc,int32,1000000,"nearly sorted (1%)",Prefix Pivot Sort,7.956
+Rust,rustc,int32,1000000,"nearly sorted (1%)",sort_unstable (ipnsort),14.374
+Rust,rustc,int32,1000000,"nearly sorted (1%)",sort (driftsort),12.642
+Rust,rustc,int32,1000000,"few distinct (4)",Prefix Pivot Sort,2.079
+Rust,rustc,int32,1000000,"few distinct (4)",sort_unstable (ipnsort),1.964
+Rust,rustc,int32,1000000,"few distinct (4)",sort (driftsort),2.414
+Rust,rustc,int32,1000000,"up-then-down",Prefix Pivot Sort,1.802
+Rust,rustc,int32,1000000,"up-then-down",sort_unstable (ipnsort),16.468
+Rust,rustc,int32,1000000,"up-then-down",sort (driftsort),3.566
+Rust,rustc,int32,1000000,"sorted + random tail",Prefix Pivot Sort,3.361
+Rust,rustc,int32,1000000,"sorted + random tail",sort_unstable (ipnsort),17.635
+Rust,rustc,int32,1000000,"sorted + random tail",sort (driftsort),4.286
+Rust,rustc,int32,1000000,"sorted, big first",Prefix Pivot Sort,0.997
+Rust,rustc,int32,1000000,"sorted, big first",sort_unstable (ipnsort),12.964
+Rust,rustc,int32,1000000,"sorted, big first",sort (driftsort),3.681
+Rust,rustc,int32,1000000,"3 runs (up/down/up)",Prefix Pivot Sort,1.949
+Rust,rustc,int32,1000000,"3 runs (up/down/up)",sort_unstable (ipnsort),16.629
+Rust,rustc,int32,1000000,"3 runs (up/down/up)",sort (driftsort),5.581
+Rust,rustc,int32,1000000,"random head + sorted",Prefix Pivot Sort,5.399
+Rust,rustc,int32,1000000,"random head + sorted",sort_unstable (ipnsort),14.663
+Rust,rustc,int32,1000000,"random head + sorted",sort (driftsort),5.396
+Rust,rustc,int32,1000000,"reversed, equal keys",Prefix Pivot Sort,0.723
+Rust,rustc,int32,1000000,"reversed, equal keys",sort_unstable (ipnsort),13.044
+Rust,rustc,int32,1000000,"reversed, equal keys",sort (driftsort),12.892
+Rust,rustc,double,1000,"random",Prefix Pivot Sort,12.129
+Rust,rustc,double,1000,"random",sort_unstable (ipnsort),8.821
+Rust,rustc,double,1000,"random",sort (driftsort),14.514
+Rust,rustc,double,1000,"sorted",Prefix Pivot Sort,0.469
+Rust,rustc,double,1000,"sorted",sort_unstable (ipnsort),0.464
+Rust,rustc,double,1000,"sorted",sort (driftsort),0.451
+Rust,rustc,double,1000,"reversed",Prefix Pivot Sort,0.646
+Rust,rustc,double,1000,"reversed",sort_unstable (ipnsort),0.516
+Rust,rustc,double,1000,"reversed",sort (driftsort),0.593
+Rust,rustc,double,1000,"nearly sorted (1%)",Prefix Pivot Sort,4.168
+Rust,rustc,double,1000,"nearly sorted (1%)",sort_unstable (ipnsort),7.482
+Rust,rustc,double,1000,"nearly sorted (1%)",sort (driftsort),14.793
+Rust,rustc,double,1000,"few distinct (4)",Prefix Pivot Sort,2.549
+Rust,rustc,double,1000,"few distinct (4)",sort_unstable (ipnsort),2.325
+Rust,rustc,double,1000,"few distinct (4)",sort (driftsort),3.373
+Rust,rustc,double,1000,"up-then-down",Prefix Pivot Sort,1.468
+Rust,rustc,double,1000,"up-then-down",sort_unstable (ipnsort),7.429
+Rust,rustc,double,1000,"up-then-down",sort (driftsort),4.079
+Rust,rustc,double,1000,"sorted + random tail",Prefix Pivot Sort,2.215
+Rust,rustc,double,1000,"sorted + random tail",sort_unstable (ipnsort),9.073
+Rust,rustc,double,1000,"sorted + random tail",sort (driftsort),4.216
+Rust,rustc,double,1000,"sorted, big first",Prefix Pivot Sort,0.527
+Rust,rustc,double,1000,"sorted, big first",sort_unstable (ipnsort),6.713
+Rust,rustc,double,1000,"sorted, big first",sort (driftsort),4.475
+Rust,rustc,double,1000,"3 runs (up/down/up)",Prefix Pivot Sort,1.218
+Rust,rustc,double,1000,"3 runs (up/down/up)",sort_unstable (ipnsort),7.634
+Rust,rustc,double,1000,"3 runs (up/down/up)",sort (driftsort),6.157
+Rust,rustc,double,1000,"random head + sorted",Prefix Pivot Sort,3.652
+Rust,rustc,double,1000,"random head + sorted",sort_unstable (ipnsort),9.042
+Rust,rustc,double,1000,"random head + sorted",sort (driftsort),5.862
+Rust,rustc,double,1000,"reversed, equal keys",Prefix Pivot Sort,0.504
+Rust,rustc,double,1000,"reversed, equal keys",sort_unstable (ipnsort),7.134
+Rust,rustc,double,1000,"reversed, equal keys",sort (driftsort),9.989
+Rust,rustc,double,100000,"random",Prefix Pivot Sort,19.805
+Rust,rustc,double,100000,"random",sort_unstable (ipnsort),14.733
+Rust,rustc,double,100000,"random",sort (driftsort),23.366
+Rust,rustc,double,100000,"sorted",Prefix Pivot Sort,0.553
+Rust,rustc,double,100000,"sorted",sort_unstable (ipnsort),0.553
+Rust,rustc,double,100000,"sorted",sort (driftsort),0.568
+Rust,rustc,double,100000,"reversed",Prefix Pivot Sort,0.719
+Rust,rustc,double,100000,"reversed",sort_unstable (ipnsort),0.689
+Rust,rustc,double,100000,"reversed",sort (driftsort),0.729
+Rust,rustc,double,100000,"nearly sorted (1%)",Prefix Pivot Sort,7.911
+Rust,rustc,double,100000,"nearly sorted (1%)",sort_unstable (ipnsort),14.151
+Rust,rustc,double,100000,"nearly sorted (1%)",sort (driftsort),19.773
+Rust,rustc,double,100000,"few distinct (4)",Prefix Pivot Sort,2.783
+Rust,rustc,double,100000,"few distinct (4)",sort_unstable (ipnsort),2.308
+Rust,rustc,double,100000,"few distinct (4)",sort (driftsort),3.938
+Rust,rustc,double,100000,"up-then-down",Prefix Pivot Sort,2.087
+Rust,rustc,double,100000,"up-then-down",sort_unstable (ipnsort),15.093
+Rust,rustc,double,100000,"up-then-down",sort (driftsort),4.865
+Rust,rustc,double,100000,"sorted + random tail",Prefix Pivot Sort,3.589
+Rust,rustc,double,100000,"sorted + random tail",sort_unstable (ipnsort),14.591
+Rust,rustc,double,100000,"sorted + random tail",sort (driftsort),5.696
+Rust,rustc,double,100000,"sorted, big first",Prefix Pivot Sort,1.448
+Rust,rustc,double,100000,"sorted, big first",sort_unstable (ipnsort),13.350
+Rust,rustc,double,100000,"sorted, big first",sort (driftsort),5.339
+Rust,rustc,double,100000,"3 runs (up/down/up)",Prefix Pivot Sort,1.885
+Rust,rustc,double,100000,"3 runs (up/down/up)",sort_unstable (ipnsort),14.899
+Rust,rustc,double,100000,"3 runs (up/down/up)",sort (driftsort),7.307
+Rust,rustc,double,100000,"random head + sorted",Prefix Pivot Sort,5.359
+Rust,rustc,double,100000,"random head + sorted",sort_unstable (ipnsort),13.315
+Rust,rustc,double,100000,"random head + sorted",sort (driftsort),6.966
+Rust,rustc,double,100000,"reversed, equal keys",Prefix Pivot Sort,1.509
+Rust,rustc,double,100000,"reversed, equal keys",sort_unstable (ipnsort),13.170
+Rust,rustc,double,100000,"reversed, equal keys",sort (driftsort),18.206
+Rust,rustc,double,1000000,"random",Prefix Pivot Sort,23.025
+Rust,rustc,double,1000000,"random",sort_unstable (ipnsort),17.738
+Rust,rustc,double,1000000,"random",sort (driftsort),29.216
+Rust,rustc,double,1000000,"sorted",Prefix Pivot Sort,0.659
+Rust,rustc,double,1000000,"sorted",sort_unstable (ipnsort),0.626
+Rust,rustc,double,1000000,"sorted",sort (driftsort),0.628
+Rust,rustc,double,1000000,"reversed",Prefix Pivot Sort,0.899
+Rust,rustc,double,1000000,"reversed",sort_unstable (ipnsort),0.785
+Rust,rustc,double,1000000,"reversed",sort (driftsort),0.809
+Rust,rustc,double,1000000,"nearly sorted (1%)",Prefix Pivot Sort,9.844
+Rust,rustc,double,1000000,"nearly sorted (1%)",sort_unstable (ipnsort),16.361
+Rust,rustc,double,1000000,"nearly sorted (1%)",sort (driftsort),22.602
+Rust,rustc,double,1000000,"few distinct (4)",Prefix Pivot Sort,3.391
+Rust,rustc,double,1000000,"few distinct (4)",sort_unstable (ipnsort),2.623
+Rust,rustc,double,1000000,"few distinct (4)",sort (driftsort),7.441
+Rust,rustc,double,1000000,"up-then-down",Prefix Pivot Sort,2.194
+Rust,rustc,double,1000000,"up-then-down",sort_unstable (ipnsort),20.931
+Rust,rustc,double,1000000,"up-then-down",sort (driftsort),5.468
+Rust,rustc,double,1000000,"sorted + random tail",Prefix Pivot Sort,3.540
+Rust,rustc,double,1000000,"sorted + random tail",sort_unstable (ipnsort),19.392
+Rust,rustc,double,1000000,"sorted + random tail",sort (driftsort),5.592
+Rust,rustc,double,1000000,"sorted, big first",Prefix Pivot Sort,1.449
+Rust,rustc,double,1000000,"sorted, big first",sort_unstable (ipnsort),15.334
+Rust,rustc,double,1000000,"sorted, big first",sort (driftsort),5.879
+Rust,rustc,double,1000000,"3 runs (up/down/up)",Prefix Pivot Sort,2.051
+Rust,rustc,double,1000000,"3 runs (up/down/up)",sort_unstable (ipnsort),17.937
+Rust,rustc,double,1000000,"3 runs (up/down/up)",sort (driftsort),7.599
+Rust,rustc,double,1000000,"random head + sorted",Prefix Pivot Sort,5.733
+Rust,rustc,double,1000000,"random head + sorted",sort_unstable (ipnsort),17.159
+Rust,rustc,double,1000000,"random head + sorted",sort (driftsort),8.085
+Rust,rustc,double,1000000,"reversed, equal keys",Prefix Pivot Sort,1.299
+Rust,rustc,double,1000000,"reversed, equal keys",sort_unstable (ipnsort),17.002
+Rust,rustc,double,1000000,"reversed, equal keys",sort (driftsort),23.543
+Rust,rustc,struct (32 bytes),1000,"random",Prefix Pivot Sort,21.352
+Rust,rustc,struct (32 bytes),1000,"random",sort_unstable (ipnsort),19.042
+Rust,rustc,struct (32 bytes),1000,"random",sort (driftsort),22.482
+Rust,rustc,struct (32 bytes),1000,"sorted",Prefix Pivot Sort,1.666
+Rust,rustc,struct (32 bytes),1000,"sorted",sort_unstable (ipnsort),1.558
+Rust,rustc,struct (32 bytes),1000,"sorted",sort (driftsort),1.672
+Rust,rustc,struct (32 bytes),1000,"reversed",Prefix Pivot Sort,2.025
+Rust,rustc,struct (32 bytes),1000,"reversed",sort_unstable (ipnsort),1.945
+Rust,rustc,struct (32 bytes),1000,"reversed",sort (driftsort),2.055
+Rust,rustc,struct (32 bytes),1000,"nearly sorted (1%)",Prefix Pivot Sort,4.477
+Rust,rustc,struct (32 bytes),1000,"nearly sorted (1%)",sort_unstable (ipnsort),11.223
+Rust,rustc,struct (32 bytes),1000,"nearly sorted (1%)",sort (driftsort),14.735
+Rust,rustc,struct (32 bytes),1000,"few distinct (4)",Prefix Pivot Sort,3.777
+Rust,rustc,struct (32 bytes),1000,"few distinct (4)",sort_unstable (ipnsort),4.674
+Rust,rustc,struct (32 bytes),1000,"few distinct (4)",sort (driftsort),5.371
+Rust,rustc,struct (32 bytes),1000,"up-then-down",Prefix Pivot Sort,2.747
+Rust,rustc,struct (32 bytes),1000,"up-then-down",sort_unstable (ipnsort),11.462
+Rust,rustc,struct (32 bytes),1000,"up-then-down",sort (driftsort),4.706
+Rust,rustc,struct (32 bytes),1000,"sorted + random tail",Prefix Pivot Sort,3.527
+Rust,rustc,struct (32 bytes),1000,"sorted + random tail",sort_unstable (ipnsort),13.311
+Rust,rustc,struct (32 bytes),1000,"sorted + random tail",sort (driftsort),5.034
+Rust,rustc,struct (32 bytes),1000,"sorted, big first",Prefix Pivot Sort,2.184
+Rust,rustc,struct (32 bytes),1000,"sorted, big first",sort_unstable (ipnsort),10.350
+Rust,rustc,struct (32 bytes),1000,"sorted, big first",sort (driftsort),5.125
+Rust,rustc,struct (32 bytes),1000,"3 runs (up/down/up)",Prefix Pivot Sort,3.765
+Rust,rustc,struct (32 bytes),1000,"3 runs (up/down/up)",sort_unstable (ipnsort),17.279
+Rust,rustc,struct (32 bytes),1000,"3 runs (up/down/up)",sort (driftsort),7.287
+Rust,rustc,struct (32 bytes),1000,"random head + sorted",Prefix Pivot Sort,4.892
+Rust,rustc,struct (32 bytes),1000,"random head + sorted",sort_unstable (ipnsort),11.754
+Rust,rustc,struct (32 bytes),1000,"random head + sorted",sort (driftsort),6.492
+Rust,rustc,struct (32 bytes),1000,"reversed, equal keys",Prefix Pivot Sort,1.279
+Rust,rustc,struct (32 bytes),1000,"reversed, equal keys",sort_unstable (ipnsort),12.010
+Rust,rustc,struct (32 bytes),1000,"reversed, equal keys",sort (driftsort),13.292
+Rust,rustc,struct (32 bytes),100000,"random",Prefix Pivot Sort,32.145
+Rust,rustc,struct (32 bytes),100000,"random",sort_unstable (ipnsort),32.404
+Rust,rustc,struct (32 bytes),100000,"random",sort (driftsort),43.791
+Rust,rustc,struct (32 bytes),100000,"sorted",Prefix Pivot Sort,2.763
+Rust,rustc,struct (32 bytes),100000,"sorted",sort_unstable (ipnsort),2.649
+Rust,rustc,struct (32 bytes),100000,"sorted",sort (driftsort),2.674
+Rust,rustc,struct (32 bytes),100000,"reversed",Prefix Pivot Sort,4.023
+Rust,rustc,struct (32 bytes),100000,"reversed",sort_unstable (ipnsort),4.107
+Rust,rustc,struct (32 bytes),100000,"reversed",sort (driftsort),4.204
+Rust,rustc,struct (32 bytes),100000,"nearly sorted (1%)",Prefix Pivot Sort,10.487
+Rust,rustc,struct (32 bytes),100000,"nearly sorted (1%)",sort_unstable (ipnsort),24.123
+Rust,rustc,struct (32 bytes),100000,"nearly sorted (1%)",sort (driftsort),33.205
+Rust,rustc,struct (32 bytes),100000,"few distinct (4)",Prefix Pivot Sort,7.389
+Rust,rustc,struct (32 bytes),100000,"few distinct (4)",sort_unstable (ipnsort),8.801
+Rust,rustc,struct (32 bytes),100000,"few distinct (4)",sort (driftsort),21.561
+Rust,rustc,struct (32 bytes),100000,"up-then-down",Prefix Pivot Sort,7.037
+Rust,rustc,struct (32 bytes),100000,"up-then-down",sort_unstable (ipnsort),28.253
+Rust,rustc,struct (32 bytes),100000,"up-then-down",sort (driftsort),8.477
+Rust,rustc,struct (32 bytes),100000,"sorted + random tail",Prefix Pivot Sort,7.297
+Rust,rustc,struct (32 bytes),100000,"sorted + random tail",sort_unstable (ipnsort),27.387
+Rust,rustc,struct (32 bytes),100000,"sorted + random tail",sort (driftsort),8.787
+Rust,rustc,struct (32 bytes),100000,"sorted, big first",Prefix Pivot Sort,4.680
+Rust,rustc,struct (32 bytes),100000,"sorted, big first",sort_unstable (ipnsort),19.990
+Rust,rustc,struct (32 bytes),100000,"sorted, big first",sort (driftsort),10.080
+Rust,rustc,struct (32 bytes),100000,"3 runs (up/down/up)",Prefix Pivot Sort,7.859
+Rust,rustc,struct (32 bytes),100000,"3 runs (up/down/up)",sort_unstable (ipnsort),28.249
+Rust,rustc,struct (32 bytes),100000,"3 runs (up/down/up)",sort (driftsort),17.522
+Rust,rustc,struct (32 bytes),100000,"random head + sorted",Prefix Pivot Sort,9.742
+Rust,rustc,struct (32 bytes),100000,"random head + sorted",sort_unstable (ipnsort),23.223
+Rust,rustc,struct (32 bytes),100000,"random head + sorted",sort (driftsort),17.026
+Rust,rustc,struct (32 bytes),100000,"reversed, equal keys",Prefix Pivot Sort,3.894
+Rust,rustc,struct (32 bytes),100000,"reversed, equal keys",sort_unstable (ipnsort),22.630
+Rust,rustc,struct (32 bytes),100000,"reversed, equal keys",sort (driftsort),32.435
+Rust,rustc,struct (32 bytes),1000000,"random",Prefix Pivot Sort,42.661
+Rust,rustc,struct (32 bytes),1000000,"random",sort_unstable (ipnsort),40.994
+Rust,rustc,struct (32 bytes),1000000,"random",sort (driftsort),74.480
+Rust,rustc,struct (32 bytes),1000000,"sorted",Prefix Pivot Sort,2.311
+Rust,rustc,struct (32 bytes),1000000,"sorted",sort_unstable (ipnsort),2.383
+Rust,rustc,struct (32 bytes),1000000,"sorted",sort (driftsort),2.422
+Rust,rustc,struct (32 bytes),1000000,"reversed",Prefix Pivot Sort,4.737
+Rust,rustc,struct (32 bytes),1000000,"reversed",sort_unstable (ipnsort),4.554
+Rust,rustc,struct (32 bytes),1000000,"reversed",sort (driftsort),4.430
+Rust,rustc,struct (32 bytes),1000000,"nearly sorted (1%)",Prefix Pivot Sort,18.500
+Rust,rustc,struct (32 bytes),1000000,"nearly sorted (1%)",sort_unstable (ipnsort),42.081
+Rust,rustc,struct (32 bytes),1000000,"nearly sorted (1%)",sort (driftsort),61.803
+Rust,rustc,struct (32 bytes),1000000,"few distinct (4)",Prefix Pivot Sort,8.383
+Rust,rustc,struct (32 bytes),1000000,"few distinct (4)",sort_unstable (ipnsort),10.234
+Rust,rustc,struct (32 bytes),1000000,"few distinct (4)",sort (driftsort),28.831
+Rust,rustc,struct (32 bytes),1000000,"up-then-down",Prefix Pivot Sort,9.878
+Rust,rustc,struct (32 bytes),1000000,"up-then-down",sort_unstable (ipnsort),51.058
+Rust,rustc,struct (32 bytes),1000000,"up-then-down",sort (driftsort),11.013
+Rust,rustc,struct (32 bytes),1000000,"sorted + random tail",Prefix Pivot Sort,8.600
+Rust,rustc,struct (32 bytes),1000000,"sorted + random tail",sort_unstable (ipnsort),37.721
+Rust,rustc,struct (32 bytes),1000000,"sorted + random tail",sort (driftsort),10.897
+Rust,rustc,struct (32 bytes),1000000,"sorted, big first",Prefix Pivot Sort,3.849
+Rust,rustc,struct (32 bytes),1000000,"sorted, big first",sort_unstable (ipnsort),25.797
+Rust,rustc,struct (32 bytes),1000000,"sorted, big first",sort (driftsort),9.450
+Rust,rustc,struct (32 bytes),1000000,"3 runs (up/down/up)",Prefix Pivot Sort,8.467
+Rust,rustc,struct (32 bytes),1000000,"3 runs (up/down/up)",sort_unstable (ipnsort),34.979
+Rust,rustc,struct (32 bytes),1000000,"3 runs (up/down/up)",sort (driftsort),15.237
+Rust,rustc,struct (32 bytes),1000000,"random head + sorted",Prefix Pivot Sort,11.593
+Rust,rustc,struct (32 bytes),1000000,"random head + sorted",sort_unstable (ipnsort),31.614
+Rust,rustc,struct (32 bytes),1000000,"random head + sorted",sort (driftsort),18.727
+Rust,rustc,struct (32 bytes),1000000,"reversed, equal keys",Prefix Pivot Sort,4.260
+Rust,rustc,struct (32 bytes),1000000,"reversed, equal keys",sort_unstable (ipnsort),33.664
+Rust,rustc,struct (32 bytes),1000000,"reversed, equal keys",sort (driftsort),54.994
+Rust,rustc,string,1000,"random",Prefix Pivot Sort,48.159
+Rust,rustc,string,1000,"random",sort_unstable (ipnsort),38.795
+Rust,rustc,string,1000,"random",sort (driftsort),46.222
+Rust,rustc,string,1000,"sorted",Prefix Pivot Sort,1.981
+Rust,rustc,string,1000,"sorted",sort_unstable (ipnsort),1.910
+Rust,rustc,string,1000,"sorted",sort (driftsort),1.948
+Rust,rustc,string,1000,"reversed",Prefix Pivot Sort,2.509
+Rust,rustc,string,1000,"reversed",sort_unstable (ipnsort),2.433
+Rust,rustc,string,1000,"reversed",sort (driftsort),2.480
+Rust,rustc,string,1000,"nearly sorted (1%)",Prefix Pivot Sort,12.180
+Rust,rustc,string,1000,"nearly sorted (1%)",sort_unstable (ipnsort),27.260
+Rust,rustc,string,1000,"nearly sorted (1%)",sort (driftsort),42.417
+Rust,rustc,string,1000,"few distinct (4)",Prefix Pivot Sort,21.710
+Rust,rustc,string,1000,"few distinct (4)",sort_unstable (ipnsort),18.975
+Rust,rustc,string,1000,"few distinct (4)",sort (driftsort),21.960
+Rust,rustc,string,1000,"up-then-down",Prefix Pivot Sort,7.371
+Rust,rustc,string,1000,"up-then-down",sort_unstable (ipnsort),33.000
+Rust,rustc,string,1000,"up-then-down",sort (driftsort),15.821
+Rust,rustc,string,1000,"sorted + random tail",Prefix Pivot Sort,8.662
+Rust,rustc,string,1000,"sorted + random tail",sort_unstable (ipnsort),34.621
+Rust,rustc,string,1000,"sorted + random tail",sort (driftsort),16.955
+Rust,rustc,string,1000,"sorted, big first",Prefix Pivot Sort,2.960
+Rust,rustc,string,1000,"sorted, big first",sort_unstable (ipnsort),26.255
+Rust,rustc,string,1000,"sorted, big first",sort (driftsort),15.040
+Rust,rustc,string,1000,"3 runs (up/down/up)",Prefix Pivot Sort,6.337
+Rust,rustc,string,1000,"3 runs (up/down/up)",sort_unstable (ipnsort),32.900
+Rust,rustc,string,1000,"3 runs (up/down/up)",sort (driftsort),21.143
+Rust,rustc,string,1000,"random head + sorted",Prefix Pivot Sort,12.421
+Rust,rustc,string,1000,"random head + sorted",sort_unstable (ipnsort),30.450
+Rust,rustc,string,1000,"random head + sorted",sort (driftsort),19.941
+Rust,rustc,string,1000,"reversed, equal keys",Prefix Pivot Sort,4.196
+Rust,rustc,string,1000,"reversed, equal keys",sort_unstable (ipnsort),32.175
+Rust,rustc,string,1000,"reversed, equal keys",sort (driftsort),37.397
+Rust,rustc,string,100000,"random",Prefix Pivot Sort,89.677
+Rust,rustc,string,100000,"random",sort_unstable (ipnsort),91.998
+Rust,rustc,string,100000,"random",sort (driftsort),111.024
+Rust,rustc,string,100000,"sorted",Prefix Pivot Sort,3.830
+Rust,rustc,string,100000,"sorted",sort_unstable (ipnsort),3.764
+Rust,rustc,string,100000,"sorted",sort (driftsort),3.833
+Rust,rustc,string,100000,"reversed",Prefix Pivot Sort,3.885
+Rust,rustc,string,100000,"reversed",sort_unstable (ipnsort),4.053
+Rust,rustc,string,100000,"reversed",sort (driftsort),4.047
+Rust,rustc,string,100000,"nearly sorted (1%)",Prefix Pivot Sort,30.586
+Rust,rustc,string,100000,"nearly sorted (1%)",sort_unstable (ipnsort),56.007
+Rust,rustc,string,100000,"nearly sorted (1%)",sort (driftsort),71.959
+Rust,rustc,string,100000,"few distinct (4)",Prefix Pivot Sort,33.402
+Rust,rustc,string,100000,"few distinct (4)",sort_unstable (ipnsort),36.137
+Rust,rustc,string,100000,"few distinct (4)",sort (driftsort),44.782
+Rust,rustc,string,100000,"up-then-down",Prefix Pivot Sort,10.047
+Rust,rustc,string,100000,"up-then-down",sort_unstable (ipnsort),83.833
+Rust,rustc,string,100000,"up-then-down",sort (driftsort),20.150
+Rust,rustc,string,100000,"sorted + random tail",Prefix Pivot Sort,21.252
+Rust,rustc,string,100000,"sorted + random tail",sort_unstable (ipnsort),76.969
+Rust,rustc,string,100000,"sorted + random tail",sort (driftsort),27.391
+Rust,rustc,string,100000,"sorted, big first",Prefix Pivot Sort,4.930
+Rust,rustc,string,100000,"sorted, big first",sort_unstable (ipnsort),51.922
+Rust,rustc,string,100000,"sorted, big first",sort (driftsort),17.964
+Rust,rustc,string,100000,"3 runs (up/down/up)",Prefix Pivot Sort,11.317
+Rust,rustc,string,100000,"3 runs (up/down/up)",sort_unstable (ipnsort),77.470
+Rust,rustc,string,100000,"3 runs (up/down/up)",sort (driftsort),28.550
+Rust,rustc,string,100000,"random head + sorted",Prefix Pivot Sort,23.907
+Rust,rustc,string,100000,"random head + sorted",sort_unstable (ipnsort),63.572
+Rust,rustc,string,100000,"random head + sorted",sort (driftsort),31.395
+Rust,rustc,string,100000,"reversed, equal keys",Prefix Pivot Sort,5.912
+Rust,rustc,string,100000,"reversed, equal keys",sort_unstable (ipnsort),61.353
+Rust,rustc,string,100000,"reversed, equal keys",sort (driftsort),68.987

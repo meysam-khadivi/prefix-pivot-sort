@@ -1,0 +1,16 @@
+# Rust
+rust/target/
+# build outputs
+*.o
+*.ppu
+*.exe
+benchmark/build/
+cpp/test
+tools/adversary
+tools/partial_adversary
+tools/worst_case_search
+pascal/TestPrefixPivotSort
+# Delphi IDE files (history/2007 is kept as it was)
+*.dcu
+*.~*
+__history/
