@@ -1,0 +1,29 @@
+name: Publish Rust crate
+
+# Runs when a release with a tag like v1.0.0 is published on GitHub, or by hand
+# (Actions > Publish Rust crate > Run workflow). Needs the repository secret
+# CARGO_REGISTRY_TOKEN (an API token from https://crates.io/settings/tokens).
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'v')
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --release
+      - name: Publish to crates.io
+        run: cargo publish
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
