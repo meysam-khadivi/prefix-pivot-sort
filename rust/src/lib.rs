@@ -546,8 +546,7 @@ unsafe fn core<T, F: FnMut(&T, &T) -> bool>(
             if (mx - q + 1) >= n / 4
                 && (lt(at(l, a), at(l, q)) || lt(at(l, b), at(l, q)) || lt(at(l, c), at(l, q)) || lt(at(l, d), at(l, q)))
             {
-                let i;
-                if !lt(at(l, b), at(l, a)) && !lt(at(l, c), at(l, b)) && !lt(at(l, d), at(l, c)) {
+                let i = if !lt(at(l, b), at(l, a)) && !lt(at(l, c), at(l, b)) && !lt(at(l, d), at(l, c)) {
                     let mut ii = mn - 1;
                     j = q;
                     {
@@ -560,11 +559,11 @@ unsafe fn core<T, F: FnMut(&T, &T) -> bool>(
                         }
                     }
                     if ii < q { swp(l, ii, q); }
-                    i = ii;
+                    ii
                 } else {
                     swp(l, mn, q); // pivot to the front, partition l[mn+1..=q]
-                    i = block_part(l, mn, q, lt).0;
-                }
+                    block_part(l, mn, q, lt).0
+                };
                 // l[mn..i) < pivot = l[i] <= l[i+1..=q], l[q+1..=mx] sorted
                 if (i - mn) < (q - mn) / 8 { allow_suffix = false; }
                 let rmn = i + 1;
