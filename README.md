@@ -1,6 +1,9 @@
 # Prefix Pivot Sort
 
 [![CI](https://github.com/meysam-khadivi/prefix-pivot-sort/actions/workflows/ci.yml/badge.svg)](https://github.com/meysam-khadivi/prefix-pivot-sort/actions/workflows/ci.yml)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.25605-b31b1b.svg)](https://arxiv.org/abs/2612.25605)
+[![crates.io](https://img.shields.io/crates/v/prefix-pivot-sort.svg)](https://crates.io/crates/prefix-pivot-sort)
+[![Go Reference](https://pkg.go.dev/badge/github.com/meysam-khadivi/prefix-pivot-sort/go.svg)](https://pkg.go.dev/github.com/meysam-khadivi/prefix-pivot-sort/go)
 
 Prefix Pivot Sort is an adaptive, in-place, unstable comparison sort. It grew out of
 a small quick sort idea from 2007: **use the sorted prefix of the array as the
@@ -8,6 +11,9 @@ pivot source** and remember where that prefix ends (the *header*), so the
 recursion never scans it again. The final version keeps that idea at its core
 and adds run detection with galloping merges (from Timsort) and the branchless
 partitioning techniques of pdqsort and ipnsort.
+
+**Paper:** M. Khadiviboroujeni, *Prefix Pivot Sort: Quicksort with a Sorted-Prefix Pivot, from a 2007 Student Idea to an Adaptive General-Purpose Sort*, arXiv:2612.25605 [cs.DS], 2026.
+<https://arxiv.org/abs/2612.25605>
 
 The same algorithm is available in four languages:
 
@@ -86,7 +92,8 @@ prefixpivot.SortCmp(x, cmp.Compare[int])                      // like slices.Sor
 Extra memory: none for random data; at most n/2 elements for merges.
 The comparison must be a strict weak ordering (as for `std::sort`). In Rust and
 Go a wrong comparison or a panicking comparison never corrupts memory or loses
-elements; the order is then unspecified. More detail: [docs/algorithm.md](docs/algorithm.md).
+elements; the order is then unspecified. More detail: [docs/algorithm.md](docs/algorithm.md) and the
+[paper on arXiv](https://arxiv.org/abs/2612.25605).
 
 ## Performance
 
@@ -166,7 +173,27 @@ takes about an hour). `python3 benchmark/summary.py` prints the tables above.
 The core idea was written in Delphi in September 2007 as a modified quick sort
 (the original code is kept unchanged in [history/2007/](history/2007)). In
 December 2026 it was developed further, step by step, into the final version
-here. See [HISTORY.md](HISTORY.md) for the story and the intermediate versions.
+here. See [HISTORY.md](HISTORY.md) for the story and the intermediate versions,
+and the [paper](https://arxiv.org/abs/2612.25605) for the full description and measurements.
+
+## Citation
+
+If you use Prefix Pivot Sort in academic work, please cite the paper:
+
+```bibtex
+@misc{khadiviboroujeni2026prefixpivotsort,
+  title         = {Prefix Pivot Sort: Quicksort with a Sorted-Prefix Pivot,
+                   from a 2007 Student Idea to an Adaptive General-Purpose Sort},
+  author        = {Khadiviboroujeni, Meysam},
+  year          = {2026},
+  eprint        = {2612.25605},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DS},
+  url           = {https://arxiv.org/abs/2612.25605}
+}
+```
+
+GitHub's "Cite this repository" button uses [CITATION.cff](CITATION.cff).
 
 ## Author
 

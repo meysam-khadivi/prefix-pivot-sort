@@ -18,6 +18,9 @@
 // merges. A comparison function that is not a strict weak ordering gives an
 // unspecified order but never a panic and never a lost element.
 //
+// Paper: M. Khadiviboroujeni, "Prefix Pivot Sort: Quicksort with a Sorted-Prefix Pivot, from a 2007 Student Idea to an Adaptive General-Purpose Sort",
+// arXiv:2612.25605 (2026), https://arxiv.org/abs/2612.25605
+//
 // The code is written once in template.go.txt; gen.sh makes the two copies.
 package prefixpivot
 

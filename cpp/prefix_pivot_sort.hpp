@@ -37,6 +37,8 @@
 //  BlockQuicksort (Edelkamp & Weiss); Lomuto cyclic partition and the
 //  sorting networks after Rust's ipnsort (Lukas Bergdoll & Orson Peters,
 //  MIT/Apache-2.0); galloping merge after Timsort (Tim Peters).
+//
+//  Paper: M. Khadiviboroujeni, arXiv:2612.25605 (2026), https://arxiv.org/abs/2612.25605
 #pragma once
 #include <algorithm>
 #include <cstddef>

@@ -25,6 +25,9 @@
 //! the standard library's ipnsort (Lukas Bergdoll & Orson Peters);
 //! galloping merge after Timsort (Tim Peters).
 //!
+//! Paper: M. Khadiviboroujeni, *Prefix Pivot Sort: Quicksort with a Sorted-Prefix Pivot, from a 2007 Student Idea to an Adaptive General-Purpose Sort*,
+//! arXiv:2612.25605 (2026), <https://arxiv.org/abs/2612.25605>.
+//!
 //! # Example
 //!
 //! ```

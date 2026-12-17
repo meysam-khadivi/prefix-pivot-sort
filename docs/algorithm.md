@@ -4,6 +4,8 @@ This page describes the final version as implemented in
 [`cpp/prefix_pivot_sort.hpp`](../cpp/prefix_pivot_sort.hpp). The Rust and Go versions follow the
 same structure; the Pascal version leaves out the sorting networks and the
 Lomuto partition (they only pay off with an optimizing C++/Rust compiler).
+The [paper on arXiv](https://arxiv.org/abs/2612.25605) gives the full description, the history and
+the measurements.
 
 Notation: `l[mn..mx]` is the range being sorted, `lt(a, b)` is the "less than"
 comparison.
