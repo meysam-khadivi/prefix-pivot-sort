@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use Prefix Pivot Sort, please cite the paper below."
+title: "Prefix Pivot Sort"
+type: software
+authors:
+  - family-names: Khadiviboroujeni
+    given-names: Meysam
+    affiliation: Independent researcher
+version: 1.0.0
+date-released: "2026-12-14"
+license:
+  - MIT
+  - Apache-2.0
+repository-code: "https://github.com/meysam-khadivi/prefix-pivot-sort"
+keywords:
+  - sorting
+  - quicksort
+  - adaptive sorting
+  - algorithms
+preferred-citation:
+  type: article
+  title: "Prefix Pivot Sort: Quicksort with a Sorted-Prefix Pivot, from a 2007 Student Idea to an Adaptive General-Purpose Sort"
+  authors:
+    - family-names: Khadiviboroujeni
+      given-names: Meysam
+  year: 2026
+  journal: "arXiv"
+  url: "https://arxiv.org/abs/2612.25605"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.25605"
+      description: "arXiv identifier (cs.DS)"

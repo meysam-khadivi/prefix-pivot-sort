@@ -7,6 +7,8 @@ unit PrefixPivotSortUnit;
   the final C++, Rust and Go versions, without the parts that only pay off
   with an optimizing C++/Rust compiler (sorting networks, Lomuto partition).
 
+  Paper: M. Khadiviboroujeni, arXiv:2612.25605 (2026), https://arxiv.org/abs/2612.25605
+
   1) Run scan (from Timsort): natural ascending runs and descending runs
      (also with equal keys) are found; descending ones are reversed. If the
      runs cover most of the array, the unsorted pieces are quick sorted and

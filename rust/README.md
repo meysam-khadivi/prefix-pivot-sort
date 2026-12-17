@@ -28,6 +28,8 @@ tested with Miri.
 
 Minimum Rust version: 1.88. Not stable (equal elements may be reordered).
 
+Paper: [arXiv:2612.25605](https://arxiv.org/abs/2612.25605) (*Prefix Pivot Sort: Quicksort with a Sorted-Prefix Pivot, from a 2007 Student Idea to an Adaptive General-Purpose Sort*).
+
 More information, benchmarks for C++, Rust, Go and Pascal, and the history of
 the algorithm: <https://github.com/meysam-khadivi/prefix-pivot-sort>.
 

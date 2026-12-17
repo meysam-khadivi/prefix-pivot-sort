@@ -28,5 +28,7 @@ The code is written once in `template.go.txt`; `gen.sh` generates
 
 Tests: `go test -run . -tests=300000`.
 
+Paper: [arXiv:2612.25605](https://arxiv.org/abs/2612.25605) (*Prefix Pivot Sort: Quicksort with a Sorted-Prefix Pivot, from a 2007 Student Idea to an Adaptive General-Purpose Sort*).
+
 More information and benchmarks for all languages:
 <https://github.com/meysam-khadivi/prefix-pivot-sort>.
